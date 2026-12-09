@@ -1,0 +1,206 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All About BESS — battery energy storage, explained</title>
+<meta name="description" content="All About BESS explains battery energy storage systems (BESS) for complete beginners: batteries, enclosures, power conversion, controls, project finance, revenue streams, safety and the grid connection.">
+<meta property="og:title" content="All About BESS">
+<meta property="og:description" content="Battery energy storage systems, explained for everyone. A guided tour of a storage site, in plain language.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://allaboutbess.com/og-image.png">
+<meta property="og:url" content="https://allaboutbess.com/">
+<meta property="og:site_name" content="All About BESS">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Venkat Srinivasan">
+<link rel="canonical" href="https://allaboutbess.com/">
+<meta name="theme-color" content="#F5F5F3">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">{"@type":"WebSite","name":"All About BESS","url":"https://allaboutbess.com/","description":"Battery energy storage systems (BESS), explained for beginners.","inLanguage":"en","author":{"@type":"Person","name":"Venkat Srinivasan"},"@context":"https://schema.org"}</script>
+</head>
+<body>
+<header class="top">
+  <a class="wordmark" href="/">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="7" width="18" height="11" rx="3" stroke="#141414" stroke-width="1.8"/><rect x="21.2" y="10.5" width="2.2" height="4" rx="1" fill="#141414"/><path d="M11.4 9.4 9 12.8h2.2l-.9 3.4 3.3-4.3h-2.3l1.1-2.5z" fill="#141414"/></svg>
+    All About BESS
+  </a>
+  <nav class="tabs" aria-label="Sections">
+    <a class="tab active" href="/" aria-current="page">Learn</a>
+    <a class="tab" href="/news/">News</a>
+    <a class="tab" href="/contribute/">Contribute</a>
+  </nav>
+</header>
+
+<main class="learn-wrap">
+  <div class="learn-hero">
+    <h1>A battery storage site, explained.</h1>
+    <p class="lede">Battery energy storage systems (BESS) are the giant batteries that keep wind and solar power usable after dark. This is a guided tour of one. <em>Pick a question, and the site zooms in.</em></p>
+  </div>
+
+  <div class="learn-grid">
+    <div class="sim-stick">
+      <div class="sim-card">
+        <canvas id="sim" aria-label="Interactive 3D model of a battery storage site"></canvas>
+        <span class="sim-cap" id="sim-cap">The whole site</span>
+        <span class="sim-hint">drag to rotate · scroll to zoom</span>
+      </div>
+      <button class="learn-reset" id="learn-reset" type="button">Reset the tour</button>
+    </div>
+
+    <div class="learn-pane" id="pane">
+
+      <section class="pane-sec open" data-sec="batteries">
+        <button class="sec-head" type="button" aria-expanded="true">
+          <span class="sec-num">1</span><span class="sec-name">Batteries</span><span class="sec-prog" data-prog>0/5</span>
+        </button>
+        <div class="sec-body">
+          <button class="pt" type="button" data-view="batteries-0"><span class="pt-q">What is inside a battery container?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Cells. Thousands of small cells make a module, many modules make a rack, and many racks fill one container. A full site has many containers in rows. Tap through and you can see them lined up on the left.</div>
+          <button class="pt" type="button" data-view="batteries-1"><span class="pt-q">Why do most new sites use lithium iron phosphate?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Lithium iron phosphate (LFP) cells last a long time, handle heat well and need no cobalt. They cost less than other lithium types. That is why most new grid batteries choose LFP.</div>
+          <button class="pt" type="button" data-view="batteries-2"><span class="pt-q">How much energy does one container hold?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">A modern container holds about 5 megawatt-hours (MWh). That is enough to run roughly 5,000 homes for one hour. Sites today range from a handful of containers to several hundred.</div>
+          <button class="pt" type="button" data-view="batteries-3"><span class="pt-q">What wears a battery out?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Every charge and discharge ages the cells a little. Heat, very deep discharges and very fast charging age them faster. Makers guarantee a number of cycles, often 6,000 to 10,000 over the life of a project.</div>
+          <button class="pt" type="button" data-view="batteries-4"><span class="pt-q">Why does a battery need air conditioning?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Cells work best near room temperature. Too hot, and they age quickly. Too cold, and they lose power. Every container carries a cooling unit that holds the temperature in a narrow band.</div>
+        </div>
+      </section>
+
+      <section class="pane-sec" data-sec="enclosures">
+        <button class="sec-head" type="button" aria-expanded="false">
+          <span class="sec-num">2</span><span class="sec-name">BESS Enclosures</span><span class="sec-prog" data-prog>0/5</span>
+        </button>
+        <div class="sec-body">
+          <button class="pt" type="button" data-view="enclosures-0"><span class="pt-q">What is an enclosure?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">The enclosure is the shell around the batteries. Most sites use boxes the size of shipping containers, or smaller outdoor cabinets. It keeps out rain, dust and curious people.</div>
+          <button class="pt" type="button" data-view="enclosures-1"><span class="pt-q">How does it keep water and dust out?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Seals, door gaskets and roof design give each box an ingress protection (IP) rating. IP54 or higher is common outdoors: dust-protected and safe against splashing water from any side.</div>
+          <button class="pt" type="button" data-view="enclosures-2"><span class="pt-q">How does the shell handle heat and cold?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Each enclosure carries heating, ventilation and air conditioning (HVAC). Sensors watch the temperature in every rack. Fans and coolers move heat out; heaters keep winter cold away from the cells.</div>
+          <button class="pt" type="button" data-view="enclosures-3"><span class="pt-q">What happens if a fire starts inside?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">The walls are fire-rated, so a fire stays inside its box for a designed time. Vents guide hot gas out in a safe direction. Most boxes also carry smoke detectors and an automatic suppression system.</div>
+          <button class="pt" type="button" data-view="enclosures-4"><span class="pt-q">Why are the boxes spaced apart?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Space between containers slows a fire that tries to spread, and it gives service crews room to work. Fire rules and insurers set the minimum distances.</div>
+        </div>
+      </section>
+
+      <section class="pane-sec" data-sec="pcs">
+        <button class="sec-head" type="button" aria-expanded="false">
+          <span class="sec-num">3</span><span class="sec-name">Power Conversion Systems (PCS)</span><span class="sec-prog" data-prog>0/5</span>
+        </button>
+        <div class="sec-body">
+          <button class="pt" type="button" data-view="pcs-0"><span class="pt-q">What does a power conversion system do?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Batteries store direct current (DC). The grid runs on alternating current (AC). The power conversion system (PCS) changes one into the other, in both directions: AC to DC when charging, DC to AC when selling power back.</div>
+          <button class="pt" type="button" data-view="pcs-1"><span class="pt-q">What is inside a PCS?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Fast electronic switches, usually insulated-gate bipolar transistors (IGBTs). They chop and rebuild the current thousands of times per second. Filters then smooth the result into a clean wave the grid accepts.</div>
+          <button class="pt" type="button" data-view="pcs-2"><span class="pt-q">How big is a PCS?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Makers rate it in megawatts (MW). One unit is often 1 to 4 MW, the size of a small container. The total MW of all units sets how fast the site can charge or discharge.</div>
+          <button class="pt" type="button" data-view="pcs-3"><span class="pt-q">What is the difference between MW and MWh?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Megawatts (MW) measure speed: how fast energy moves. Megawatt-hours (MWh) measure volume: how much energy is stored. Divide MWh by MW and you get the duration of the battery, in hours. Most grid batteries today run 2 to 4 hours.</div>
+          <button class="pt" type="button" data-view="pcs-4"><span class="pt-q">Does conversion waste energy?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">A little. A good PCS converts about 98 to 99 percent of the energy it handles. Count the battery, cooling and transformers too, and a full site returns about 85 to 90 percent of what it took in. That is its round-trip efficiency.</div>
+        </div>
+      </section>
+
+      <section class="pane-sec" data-sec="controls">
+        <button class="sec-head" type="button" aria-expanded="false">
+          <span class="sec-num">4</span><span class="sec-name">Controls (BMS, PPC, EMS)</span><span class="sec-prog" data-prog>0/5</span>
+        </button>
+        <div class="sec-body">
+          <button class="pt" type="button" data-view="controls-0"><span class="pt-q">Who watches every single cell?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">The battery management system (BMS). It reads the voltage, current and temperature of every module many times per second. If a value crosses a limit, the BMS stops charging or discharging at once.</div>
+          <button class="pt" type="button" data-view="controls-1"><span class="pt-q">Who runs the plant as one machine?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">The power plant controller (PPC). It takes one order, for example "give the grid 40 MW now", and splits the work fairly across all inverters on site, hundreds of times per second.</div>
+          <button class="pt" type="button" data-view="controls-2"><span class="pt-q">Who decides when to buy and sell?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">The energy management system (EMS). It watches power prices, weather forecasts and contracts, and writes the charge and discharge plan. It is the trader living inside the site.</div>
+          <button class="pt" type="button" data-view="controls-3"><span class="pt-q">How do these systems talk to each other?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Over a site network with industrial protocols. The chain of command is simple: the EMS decides, the PPC coordinates, the BMS protects. Safety always outranks profit.</div>
+          <button class="pt" type="button" data-view="controls-4"><span class="pt-q">Can a site run with nobody there?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Yes. A modern site runs itself day and night. Operators watch it from a remote control room and drive out only for service. The small building on site is mostly for the network gear and the coffee machine.</div>
+        </div>
+      </section>
+
+      <section class="pane-sec" data-sec="project">
+        <button class="sec-head" type="button" aria-expanded="false">
+          <span class="sec-num">5</span><span class="sec-name">Project Development &amp; Finance</span><span class="sec-prog" data-prog>0/5</span>
+        </button>
+        <div class="sec-body">
+          <button class="pt" type="button" data-view="project-0"><span class="pt-q">Where can you build a BESS?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Close to a strong grid connection, on land with the right zoning. Good sites sit near substations, away from homes, on flat ground that does not flood. The grid connection is usually the hardest part to get.</div>
+          <button class="pt" type="button" data-view="project-1"><span class="pt-q">What permits does a project need?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Building permits, a grid connection approval and environmental checks, sometimes noise studies too. Permits often take longer than the construction itself. A site can be built in months; the paperwork takes years.</div>
+          <button class="pt" type="button" data-view="project-2"><span class="pt-q">What does a BESS cost?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Costs are quoted per unit of storage, in euros per kilowatt-hour (€/kWh). Prices have fallen for years. A complete site today costs roughly 150 to 300 €/kWh, depending on size, country and duration.</div>
+          <button class="pt" type="button" data-view="project-3"><span class="pt-q">How does a project convince a bank?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">With contracts. A bankable project proves its future income before it exists: a tolling deal, a capacity contract or a floor on revenues. Banks lend against these contracts, not against hope.</div>
+          <button class="pt" type="button" data-view="project-4"><span class="pt-q">What protects the investment?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Warranties on cells and inverters, insurance, and long-term service agreements. A degradation guarantee promises how much capacity the battery keeps each year. Together they decide how much debt a project can carry.</div>
+        </div>
+      </section>
+
+      <section class="pane-sec" data-sec="revenue">
+        <button class="sec-head" type="button" aria-expanded="false">
+          <span class="sec-num">6</span><span class="sec-name">BESS Revenue Streams</span><span class="sec-prog" data-prog>0/5</span>
+        </button>
+        <div class="sec-body">
+          <button class="pt" type="button" data-view="revenue-0"><span class="pt-q">What is energy arbitrage?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Buy low, sell high. Charge at midday when solar power floods the market and prices drop. Discharge in the evening when demand rises and prices climb. The daily price spread is the battery's bread and butter.</div>
+          <button class="pt" type="button" data-view="revenue-1"><span class="pt-q">What are ancillary services?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">The grid must hold its frequency steady at 50 hertz (Hz) in Europe, 60 Hz in North America. Batteries react in milliseconds, faster than any power plant. Grid operators pay for that speed, for example through frequency containment reserve (FCR).</div>
+          <button class="pt" type="button" data-view="revenue-2"><span class="pt-q">What is a capacity market?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Some countries pay plants simply for existing and being ready. The payment covers available megawatts, not energy actually delivered. It is a retainer for reliability in the tightest hours of the year.</div>
+          <button class="pt" type="button" data-view="revenue-3"><span class="pt-q">Can one site stack several revenues?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Yes, and most do. Frequency response in one hour, arbitrage in the next, capacity payments on top. This stacking is the norm, and the EMS shifts between streams automatically as prices change.</div>
+          <button class="pt" type="button" data-view="revenue-4"><span class="pt-q">What is a tolling agreement?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">The owner rents the battery to a trader for a fixed fee. The trader operates it, keeps the market profits and carries the market risk. The owner gets steady, predictable income.</div>
+        </div>
+      </section>
+
+      <section class="pane-sec" data-sec="safety">
+        <button class="sec-head" type="button" aria-expanded="false">
+          <span class="sec-num">7</span><span class="sec-name">Safety &amp; Fire Protection</span><span class="sec-prog" data-prog>0/5</span>
+        </button>
+        <div class="sec-body">
+          <button class="pt" type="button" data-view="safety-0"><span class="pt-q">What is thermal runaway?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">A damaged or faulty cell can start heating itself beyond control. It vents hot, flammable gas, and the heat can push neighbouring cells over the edge too. This chain reaction is called thermal runaway, and the whole safety design exists to contain it.</div>
+          <button class="pt" type="button" data-view="safety-1"><span class="pt-q">How does a site notice trouble early?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">The BMS watches temperature and voltage in every module. Gas sensors and smoke detectors add a second layer. An early alarm stops the charge and starts cooling before heat can build.</div>
+          <button class="pt" type="button" data-view="safety-2"><span class="pt-q">How do you fight a battery fire?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Mostly, you do not put it out. Crews cool the containers around the affected unit and let it burn out in a controlled way. Large amounts of water protect the neighbours, which is why sites keep water tanks and hydrants close by.</div>
+          <button class="pt" type="button" data-view="safety-3"><span class="pt-q">Which rules govern BESS safety?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Standards such as National Fire Protection Association 855 (NFPA 855) in the United States, and national fire and building codes in Europe. Insurers and local fire services often ask for more than the law requires.</div>
+          <button class="pt" type="button" data-view="safety-4"><span class="pt-q">Why do emergency plans matter?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Fire services should know the site before anything happens. Good projects train local crews, mark hazards at the gate and keep an emergency response plan that says who does what, hour by hour.</div>
+        </div>
+      </section>
+
+      <section class="pane-sec" data-sec="grid">
+        <button class="sec-head" type="button" aria-expanded="false">
+          <span class="sec-num">8</span><span class="sec-name">Grid Connection &amp; Markets</span><span class="sec-prog" data-prog>0/5</span>
+        </button>
+        <div class="sec-body">
+          <button class="pt" type="button" data-view="grid-0"><span class="pt-q">How does a BESS join the grid?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Through a transformer and switchgear at the point of interconnection (POI). The transformer steps the voltage up to grid level, and the switchgear can disconnect the site safely in a fault.</div>
+          <button class="pt" type="button" data-view="grid-1"><span class="pt-q">What is a grid code?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">The rulebook for every plant connected to the grid. It says how a plant must behave during faults and frequency swings, and what it must prove before connecting. No compliance, no connection.</div>
+          <button class="pt" type="button" data-view="grid-2"><span class="pt-q">How long does a connection take?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">Often years. Queues for new grid connections are long in many countries. A secured connection right is one of the most valuable things a project can own.</div>
+          <button class="pt" type="button" data-view="grid-3"><span class="pt-q">Where is the energy measured?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">A certified revenue meter sits at the grid boundary and counts every kilowatt-hour in and out. Markets settle all payments against this meter, so its accuracy is audited.</div>
+          <button class="pt" type="button" data-view="grid-4"><span class="pt-q">Who sends orders to the plant?</span><span class="pt-tick" aria-hidden="true"><svg width="9" height="7" viewBox="0 0 9 7"><path d="M1 3.5 3.5 6 8 1" stroke="#F5F5F3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></button>
+          <div class="pt-a">In energy markets, the site's own EMS follows its trading plan. In reserve markets, the transmission system operator (TSO) sends signals directly, sometimes every few seconds, and the PPC answers.</div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <span>All About BESS — battery energy storage, in plain language.</span>
+  <span><a href="/contribute/">Contribute</a> · No cookies, no tracking.</span>
+</footer>
+
+<script type="importmap">{"imports":{"three":"/assets/vendor/three.module.min.js","three/addons/controls/OrbitControls.js":"/assets/vendor/OrbitControls.js"}}</script>
+<script type="module" src="/assets/js/learn.js"></script>
+</body></html>

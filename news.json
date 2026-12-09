@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-09",
+  "items": [
+    {
+      "title": "Global grid-scale BESS deployments up 42%, Europe nearly 200%",
+      "url": "https://www.energy-storage.news/global-grid-scale-bess-deployments-up-42-in-ytd-europe-nearly-200/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12",
+      "summary": "Deployment data for the year so far: grid-scale batteries up 42% worldwide, with Europe installing almost three times last year's volume."
+    },
+    {
+      "title": "Brazil awards 3 GW of battery storage in first-ever auctions",
+      "url": "https://www.energy-storage.news/brazils-government-awards-3gw-of-battery-storage-power-in-first-ever-auctions/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12",
+      "summary": "Brazil held its first battery auctions and contracted 3 GW of storage, as solar and wind curtailment makes flexibility valuable."
+    },
+    {
+      "title": "Germany: LEAG and Sungrow agree 4 GWh project, TSOs complete first grid connection overhaul",
+      "url": "https://www.energy-storage.news/germany-leag-sungrow-agree-4gwh-project-tsos-complete-first-grid-connection-overhaul/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12",
+      "summary": "One of Europe's largest battery projects moves forward in Germany, while transmission operators finish the first overhaul of connection rules."
+    },
+    {
+      "title": "UK regulator makes final decision to fund 16 long-duration projects, 137 GWh of new capacity",
+      "url": "https://www.energy-storage.news/uk-regulator-makes-final-decision-to-fund-16-ldes-projects-paving-way-for-137gwh-of-new-capacity/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12",
+      "summary": "Britain's cap-and-floor scheme picks 16 long-duration storage projects, the first big state-backed push beyond lithium-ion durations."
+    },
+    {
+      "title": "UK cap-and-floor approvals include an 18-hour BESS project",
+      "url": "https://www.ess-news.com/2026/12/04/uk-cap-and-floor-for-ldes-projects-approved-includes-18-hour-bess-project/",
+      "source": "ESS News",
+      "date": "2026-12-04",
+      "summary": "Among the approved long-duration projects is a battery site designed to discharge for 18 hours, far beyond the usual 2 to 4."
+    },
+    {
+      "title": "Australia's CIS Tender 9 backs 6.5 GWh of batteries in seven solar-plus-storage hybrids",
+      "url": "https://www.energy-storage.news/australias-cis-tender-9-backs-6-5gwh-of-bess-in-seven-solar-plus-storage-hybrids/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12",
+      "summary": "Australia's latest capacity tender pairs big batteries with solar farms, a sign that hybrid projects are becoming the default down under."
+    },
+    {
+      "title": "Anchor Energy buys 308 MWh Finnish BESS ready-to-build, CATL as supplier",
+      "url": "https://www.ess-news.com/2026/12/04/anchor-energy-purchases-308-mwh-finnish-bess-as-a-ready-to-build-use-catl-as-oem/",
+      "source": "ESS News",
+      "date": "2026-12-04",
+      "summary": "Nordic storage keeps attracting buyers: Anchor Energy picks up a ready-to-build Finnish project with CATL hardware."
+    },
+    {
+      "title": "Ormat to acquire California BESS portfolio and geothermal complex for $340 million",
+      "url": "https://www.ess-news.com/2026/12/02/ormat-to-acquire-california-bess-portfolio-and-geothermal-complex-for-340-million/",
+      "source": "ESS News",
+      "date": "2026-12-02",
+      "summary": "A $340 million deal shows operating battery portfolios changing hands as the market matures."
+    },
+    {
+      "title": "Energy storage enters the 100-gigawatt era: three things to know",
+      "url": "https://about.bnef.com/insights/clean-energy/energy-storage-enters-the-100-gigawatt-era-three-things-to-know/",
+      "source": "BloombergNEF",
+      "date": "2026",
+      "summary": "BloombergNEF's annual storage outlook: annual additions pass 100 GW, and the industry's centre of gravity shifts beyond China and the US."
+    },
+    {
+      "title": "Global energy storage deployments to grow 45% year-on-year in 2026",
+      "url": "https://www.energy-storage.news/global-energy-storage-deployments-will-see-45-year-on-year-growth-surge-in-2026-bloombergnef/",
+      "source": "Energy-Storage.news",
+      "date": "2026",
+      "summary": "BloombergNEF forecasts another record year, driven by cheaper cells and markets that finally pay for flexibility."
+    },
+    {
+      "title": "Battery storage is scaling up and taking on a larger system role",
+      "url": "https://www.iea.org/commentaries/battery-storage-is-scaling-up-and-taking-on-a-larger-system-role",
+      "source": "IEA",
+      "date": "2026",
+      "summary": "The International Energy Agency on how batteries moved from a niche technology to core grid infrastructure."
+    },
+    {
+      "title": "The energy storage system surge",
+      "url": "https://www.solarpowerworldonline.com/2026/12/the-energy-storage-system-surge/",
+      "source": "Solar Power World",
+      "date": "2026-12",
+      "summary": "A US market read: storage attachments on solar projects keep rising as interconnection queues and prices push developers to hybridize."
+    }
+  ]
+}
