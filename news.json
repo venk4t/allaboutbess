@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "title": "EU ministers back cost cap on battery storage grid charges",
+      "url": "https://www.ess-news.com/2026/12/11/eu-ministers-back-cost-cap-on-battery-storage-grid-charges/",
+      "source": "ESS News",
+      "date": "2026-12-11",
+      "summary": "EU energy ministers agreed to cap storage grid fees at the costs batteries actually create and to strengthen protection against double grid charging."
+    },
+    {
+      "title": "India's battery storage auctions need bids that can deliver",
+      "url": "https://ieefa.org/resources/indias-battery-storage-auctions-need-bids-can-deliver",
+      "source": "IEEFA",
+      "date": "2026-12-11",
+      "summary": "IEEFA analysis: BESS auction tariffs fell over 60% in three years and about 17% of awarded capacity has been cancelled or retendered as winners underestimated costs."
+    },
+    {
+      "title": "New York Power Authority targets 2.8 GW of new battery storage in draft strategic plan",
+      "url": "https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12-11",
+      "summary": "The largest US state public power utility opened its 2027-28 plan for consultation: 2.8 GW of batteries alongside 3.2 GW of new solar."
+    },
+    {
+      "title": "CATL inaugurates 6.9 GWh battery plant in Indonesia, confirms LFP cell production for storage",
+      "url": "https://www.ess-news.com/2026/12/11/catl-inaugurates-6-9-gwh-battery-plant-in-indonesia-confirms-lfp-cell-production-for-ess/",
+      "source": "ESS News",
+      "date": "2026-12-11",
+      "summary": "CATL's new West Java factory will make LFP cells for stationary storage, with expansion to 15 GWh a year planned."
+    },
+    {
+      "title": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11%",
+      "url": "https://www.ess-news.com/2026/12/11/sri-lanka-plans-1-2-gw-of-batteries-as-storage-bid-drops-11/",
+      "source": "ESS News",
+      "date": "2026-12-11",
+      "summary": "A second tender round came in about 11% below the first, and the government now targets 1,245 MW of grid-connected storage by 2029, up from 160 MW."
+    },
+    {
+      "title": "Australia cuts home battery program by AUD 3.2 billion",
+      "url": "https://www.ess-news.com/2026/12/11/australia-cuts-home-battery-program-by-aud-3-2-billion/",
+      "source": "ESS News",
+      "date": "2026-12-11",
+      "summary": "Canberra trimmed the Cheaper Home Batteries Program after 630,000 subsidised installs, citing falling battery prices and cost blowouts."
+    },
+    {
+      "title": "Brazil tax exemptions could cut battery storage costs by 23.5%",
+      "url": "https://www.ess-news.com/2026/12/11/brazil-tax-exemptions-could-cut-battery-storage-costs-by-23-5/",
+      "source": "ESS News",
+      "date": "2026-12-11",
+      "summary": "Consultancy Greener estimates exempting BESS from ICMS and PIS/Cofins taxes would cut 2030 capital costs by 23.5% versus keeping current rates."
+    },
+    {
+      "title": "Atlas Renewable Energy demonstrates battery black start in Chile",
+      "url": "https://www.ess-news.com/2026/12/10/atlas-renewable-energy-demonstrates-battery-black-start-in-chile/",
+      "source": "ESS News",
+      "date": "2026-12-10",
+      "summary": "Chile's first large-scale battery black-start test: a 20 MW section of a solar-plus-storage plant re-energised an isolated grid with no external power."
+    },
     {
       "title": "Energy storage cost reductions slow sharply in 2026 as lithium-ion prices rise",
       "url": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
