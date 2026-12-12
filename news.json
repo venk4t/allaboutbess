@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "title": "DOE commits $3 billion loan backing Hawaii battery storage buildout",
+      "url": "https://gcn.com/doe-loan-hawaii-battery-storage/23934/",
+      "source": "GCN",
+      "date": "2026-12-12",
+      "summary": "The US Department of Energy made a conditional loan commitment of up to $3 billion to Hawaiian Electric, part of it earmarked for a new 40 MW battery system on Maui."
+    },
+    {
+      "title": "From MACSE to merchant? How Italy's BESS industry matured through state-backed auctions",
+      "url": "https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12-11",
+      "summary": "Italy's second MACSE auction procured 16 GWh of long-term BESS capacity at a lower clearing price than the first; industry voices weigh what comes after the auctions."
+    },
+    {
+      "title": "Where BESS growth is accelerating: key regional market developments",
+      "url": "https://www.idtechex.com/en/research-article/where-bess-growth-is-accelerating-key-regional-market-developments/35776",
+      "source": "IDTechEx",
+      "date": "2026-12-11",
+      "summary": "IDTechEx on the different engines of storage growth: US supply-chain localisation, GWh-scale procurement in Saudi Arabia and more sophisticated support in Australia."
+    },
+    {
+      "title": "Equitix raises GBP 506 million for UK energy storage fund",
+      "url": "https://www.ess-news.com/2026/12/11/equitix-raises-gbp-506-million-for-uk-energy-storage-fund/",
+      "source": "ESS News",
+      "date": "2026-12-11",
+      "summary": "Equitix closed its UK Electricity Storage Fund at GBP 506 million with the National Wealth Fund, aimed at pulling long-term private capital into British storage."
+    },
+    {
+      "title": "Coal India wins 2.54 GWh storage project",
+      "url": "https://www.ess-news.com/2026/12/11/coal-india-wins-2-54-gwh-storage-project/",
+      "source": "ESS News",
+      "date": "2026-12-11",
+      "summary": "The state coal miner won 975 MW of solar paired with 2,540 MWh of batteries in a Rajasthan tender, at tariffs of INR 3.42-3.54/kWh."
+    },
+    {
+      "title": "Qair and CATL sign contracts for 200MW/800MWh Polish battery projects",
+      "url": "https://www.power-technology.com/news/qair-catl-contracts-200mw-800mwh-polish-battery/",
+      "source": "Power Technology",
+      "date": "2026-12-11",
+      "summary": "Qair picked CATL to supply two Polish BESS sites from the 2024 capacity auction, a more than EUR 120 million investment with 17-year indexed revenues."
+    },
+    {
+      "title": "Banpu Energy Australia acquires 300 MWh Riverina BESS for $200 million",
+      "url": "https://www.pv-magazine-australia.com/2026/12/11/banpu-energy-australia-acquires-300-mwh-riverina-bess-for-200-million/",
+      "source": "pv magazine Australia",
+      "date": "2026-12-11",
+      "summary": "Thai-owned Banpu is buying the 150 MW/300 MWh Riverina and Darling Point batteries in NSW, which hold a 10-year services agreement with Shell Energy."
+    },
+    {
+      "title": "Battery market 2026 in review: pricier storage, busier grids and a passport on schedule",
+      "url": "https://www.circunomics.com/blog/battery-market-2026-in-review-pricier-storage-busier-grids-and-a-passport-on-schedule",
+      "source": "Circunomics",
+      "date": "2026-12-11",
+      "summary": "A year-in-review on rising battery prices, Germany's 54.2 GW of grid connection commitments and the coming EU battery passport."
+    },
     {
       "title": "EU ministers back cost cap on battery storage grid charges",
       "url": "https://www.ess-news.com/2026/12/11/eu-ministers-back-cost-cap-on-battery-storage-grid-charges/",
@@ -142,13 +198,6 @@
       "summary": "Britain's cap-and-floor scheme picks 16 long-duration storage projects, the first big state-backed push beyond lithium-ion durations."
     },
     {
-      "title": "UK cap-and-floor approvals include an 18-hour BESS project",
-      "url": "https://www.ess-news.com/2026/12/04/uk-cap-and-floor-for-ldes-projects-approved-includes-18-hour-bess-project/",
-      "source": "ESS News",
-      "date": "2026-12-04",
-      "summary": "Among the approved long-duration projects is a battery site designed to discharge for 18 hours, far beyond the usual 2 to 4."
-    },
-    {
       "title": "Australia's CIS Tender 9 backs 6.5 GWh of batteries in seven solar-plus-storage hybrids",
       "url": "https://www.energy-storage.news/australias-cis-tender-9-backs-6-5gwh-of-bess-in-seven-solar-plus-storage-hybrids/",
       "source": "Energy-Storage.news",
@@ -156,46 +205,11 @@
       "summary": "Australia's latest capacity tender pairs big batteries with solar farms, a sign that hybrid projects are becoming the default down under."
     },
     {
-      "title": "Anchor Energy buys 308 MWh Finnish BESS ready-to-build, CATL as supplier",
-      "url": "https://www.ess-news.com/2026/12/04/anchor-energy-purchases-308-mwh-finnish-bess-as-a-ready-to-build-use-catl-as-oem/",
-      "source": "ESS News",
-      "date": "2026-12-04",
-      "summary": "Nordic storage keeps attracting buyers: Anchor Energy picks up a ready-to-build Finnish project with CATL hardware."
-    },
-    {
-      "title": "Ormat to acquire California BESS portfolio and geothermal complex for $340 million",
-      "url": "https://www.ess-news.com/2026/12/02/ormat-to-acquire-california-bess-portfolio-and-geothermal-complex-for-340-million/",
-      "source": "ESS News",
-      "date": "2026-12-02",
-      "summary": "A $340 million deal shows operating battery portfolios changing hands as the market matures."
-    },
-    {
-      "title": "Energy storage enters the 100-gigawatt era: three things to know",
-      "url": "https://about.bnef.com/insights/clean-energy/energy-storage-enters-the-100-gigawatt-era-three-things-to-know/",
-      "source": "BloombergNEF",
-      "date": "2026",
-      "summary": "BloombergNEF's annual storage outlook: annual additions pass 100 GW, and the industry's centre of gravity shifts beyond China and the US."
-    },
-    {
-      "title": "Global energy storage deployments to grow 45% year-on-year in 2026",
-      "url": "https://www.energy-storage.news/global-energy-storage-deployments-will-see-45-year-on-year-growth-surge-in-2026-bloombergnef/",
-      "source": "Energy-Storage.news",
-      "date": "2026",
-      "summary": "BloombergNEF forecasts another record year, driven by cheaper cells and markets that finally pay for flexibility."
-    },
-    {
       "title": "Battery storage is scaling up and taking on a larger system role",
       "url": "https://www.iea.org/commentaries/battery-storage-is-scaling-up-and-taking-on-a-larger-system-role",
       "source": "IEA",
       "date": "2026",
       "summary": "The International Energy Agency on how batteries moved from a niche technology to core grid infrastructure."
-    },
-    {
-      "title": "The energy storage system surge",
-      "url": "https://www.solarpowerworldonline.com/2026/12/the-energy-storage-system-surge/",
-      "source": "Solar Power World",
-      "date": "2026-12",
-      "summary": "A US market read: storage attachments on solar projects keep rising as interconnection queues and prices push developers to hybridize."
     }
   ]
 }
