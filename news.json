@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "title": "Rystad forecasts 159 GW of new battery storage and 462 GW of solar in 2027",
+      "url": "https://www.ess-news.com/2026/12/14/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
+      "source": "ESS News",
+      "date": "2026-12-14",
+      "summary": "Rystad Energy expects another record year in 2027 and says rising battery penetration will keep reshaping daily power price patterns."
+    },
+    {
+      "title": "Who won Brazil's 3 GW of battery contracts and what it means for the next auction",
+      "url": "https://modoenergy.com/research/en/brazil-lrcap-bess-auction-results-winners",
+      "source": "Modo Energy",
+      "date": "2026-12-14",
+      "summary": "Modo Energy breaks down the winners of Brazil's first storage auction and the signals it sends for the next round."
+    },
+    {
+      "title": "Where investors will find battery returns, and where they won't",
+      "url": "https://www.rechargenews.com/opinion/where-investors-will-find-battery-returns-and-where-they-wont/2-1-2086386",
+      "source": "Recharge",
+      "date": "2026-12-14",
+      "summary": "A Recharge opinion piece on which storage markets still reward investors and which are getting crowded."
+    },
+    {
+      "title": "EU bank lends $200 million for 400 MW of batteries in Chile",
+      "url": "https://www.ess-news.com/2026/12/14/eu-bank-lends-200-million-for-400-mw-of-batteries-in-chile/",
+      "source": "ESS News",
+      "date": "2026-12-14",
+      "summary": "The European Investment Bank signed a $200 million loan with Enel Chile for three utility-scale battery projects in the north and grid upgrades in Santiago."
+    },
+    {
+      "title": "SPC Energy establishes production of cylindrical sodium-ion battery cells in Germany",
+      "url": "https://www.ess-news.com/2026/12/14/spc-energy-establishes-production-of-cylindrical-sodium-ion-battery-cells-in-germany/",
+      "source": "ESS News",
+      "date": "2026-12-14",
+      "summary": "Days after CATL's first sodium-ion storage shipment, a German manufacturer started making cylindrical sodium-ion cells domestically."
+    },
+    {
+      "title": "Maharashtra discom issues 4 GWh BESS tender with four-hour storage",
+      "url": "https://www.saurenergy.com/solar-energy-news/maharashtra-discom-issues-4-gwh-bess-tender-with-four-hour-storage-one-cycle-12906187",
+      "source": "SaurEnergy",
+      "date": "2026-12-14",
+      "summary": "MSEDCL tendered 4 GWh of battery storage with four-hour discharge; technical bids are due by January 6, 2027."
+    },
+    {
+      "title": "Storage is becoming a mandatory, supplementary asset for the grid",
+      "url": "https://www.ess-news.com/2026/12/14/storage-is-becoming-a-mandatory-supplementary-asset-for-the-grid/",
+      "source": "ESS News",
+      "date": "2026-12-14",
+      "summary": "An interview with JDEnergy's Americas president on the supplier's key markets and where battery technology is heading."
+    },
     {
       "title": "CATL ships its first sodium-ion storage systems",
       "url": "https://ev.news/news/catl-ships-its-first-sodium-ion-storage-systems-9aacfc149140/",
@@ -156,67 +205,11 @@
       "summary": "Chile's first large-scale battery black-start test: a 20 MW section of a solar-plus-storage plant re-energised an isolated grid with no external power."
     },
     {
-      "title": "Energy storage cost reductions slow sharply in 2026 as lithium-ion prices rise",
-      "url": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-10",
-      "summary": "BloombergNEF's 2026 cost survey: turnkey BESS prices fell just 9% this year, versus 31% in 2025, as lithium-ion prices rise and localisation reshapes system costs."
-    },
-    {
-      "title": "Greece's first 4-hour duration large-scale BESS comes online",
-      "url": "https://www.energy-storage.news/utility-ppc-group-brings-greeces-first-4-hour-duration-large-scale-bess-online/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-10",
-      "summary": "Utility PPC started operating a 50MW/200MWh battery at Amyntaio, on a retired coal site, doubling the 2-hour duration typical of Greek projects so far."
-    },
-    {
-      "title": "New South Wales picks 7.1 GW of renewables and 12.3 GWh of long-duration storage in record tenders",
-      "url": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-10",
-      "summary": "The state's latest roadmap tenders awarded support contracts to 16 generation and six long-duration storage projects, including Australia's biggest wind award to date."
-    },
-    {
-      "title": "AMEA Power closes financing for Egypt's first-ever standalone BESS projects",
-      "url": "https://www.energy-storage.news/amea-power-closes-financing-for-egypts-first-standalone-battery-storage-projects/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-10",
-      "summary": "US$326 million raised for two batteries totalling 750MW/1,500MWh, Egypt's first standalone storage projects to reach financial close."
-    },
-    {
-      "title": "Kyon starts building 200 MWh battery in Germany; Alight building 60 MWh in Finland",
-      "url": "https://www.energy-storage.news/kyon-starts-building-200mwh-battery-in-germany-alight-building-60mwh-in-finland/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-10",
-      "summary": "Two IPPs broke ground in the same week: Kyon Energy on a 100MW/200MWh site in Rhineland-Palatinate and Alight on a 60MWh addition to a Finnish solar farm."
-    },
-    {
-      "title": "FRV Australia secures 1.2 GWh battery storage deal",
-      "url": "https://www.ess-news.com/2026/12/10/frv-australia-secures-1-2-gwh-battery-storage-deal/",
-      "source": "ESS News",
-      "date": "2026-12-10",
-      "summary": "FRV won a long-term energy service agreement for its 140MW/1.2GWh Goonumbla BESS, an eight-hour battery beside its existing solar farm in New South Wales."
-    },
-    {
       "title": "GB BESS investment outlook: market fundamentals",
       "url": "https://modoenergy.com/research/en/gb-bess-investment-battery-outlook-dec-26",
       "source": "Modo Energy",
       "date": "2026-12-10",
       "summary": "Modo Energy's research briefing on the market fundamentals shaping battery storage investment in Great Britain."
-    },
-    {
-      "title": "Terra One, Mirai Power, Greentech and Aukera take major slices of Germany's 12.4 GW battery grid allocation",
-      "url": "https://www.ess-news.com/2026/12/09/terra-one-mirai-power-and-aukera-secure-major-slices-of-germanys-12-4-gw-battery-grid-allocation/",
-      "source": "ESS News",
-      "date": "2026-12-09",
-      "summary": "Winners are emerging from Germany's new maturity-based grid connection process: Terra One alone secured 1.8 GW across five BESS projects."
-    },
-    {
-      "title": "Battery storage is scaling up and taking on a larger system role",
-      "url": "https://www.iea.org/commentaries/battery-storage-is-scaling-up-and-taking-on-a-larger-system-role",
-      "source": "IEA",
-      "date": "2026",
-      "summary": "The International Energy Agency on how batteries moved from a niche technology to core grid infrastructure."
     }
   ]
 }
