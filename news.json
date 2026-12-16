@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "title": "Data centres are reshaping the US energy storage market. What comes next?",
+      "url": "https://www.woodmac.com/news/opinion/data-centres-are-reshaping-the-us-energy-storage-market.-heres-what-comes-next",
+      "source": "Wood Mackenzie",
+      "date": "2026-12-16",
+      "summary": "Wood Mackenzie on how data centre demand is redrawing the US storage market and what it means for developers."
+    },
+    {
+      "title": "Mitnetz signs flexible grid deals for four German batteries totaling 295 MW",
+      "url": "https://www.ess-news.com/2026/12/16/mitnetz-signs-flexible-grid-deals-for-four-german-batteries-totaling-295-mw/",
+      "source": "ESS News",
+      "date": "2026-12-16",
+      "summary": "Distribution operator Mitnetz signed flexible connection agreements for four standalone batteries in Saxony and Saxony-Anhalt, the first due online in January 2027."
+    },
+    {
+      "title": "Frankfurt Airport is looking for partners to build a 5-hour BESS",
+      "url": "https://www.ess-news.com/2026/12/16/frankfurt-airport-is-looking-for-partners-to-build-a-5-hour-bess/",
+      "source": "ESS News",
+      "date": "2026-12-16",
+      "summary": "Frankfurt Airport wants partners for a five-hour battery on site, a sign that big power users are moving into storage."
+    },
+    {
+      "title": "Tesla's solid-state transformer: how does it compare to other SSTs?",
+      "url": "https://www.energy-storage.news/teslas-solid-state-transformer-got-everybodys-attention-how-does-it-compare-to-other-ssts/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12-16",
+      "summary": "Tesla's solid-state transformer got attention this week; here is how it stacks up against rival designs."
+    },
+    {
+      "title": "Saft, Alfen and others complete c.600 MWh of BESS in Belgium, Netherlands, Estonia and Latvia",
+      "url": "https://www.energy-storage.news/owner-operators-complete-c-600mwh-of-bess-projects-in-belgium-netherlands-estonia-and-latvia/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12-16",
+      "summary": "A wave of European completions: TotalEnergies and Saft inaugurated a 25MW/75MWh site in Belgium, with Alfen and others finishing projects across three more countries."
+    },
+    {
+      "title": "US roundup: FPL inaugurates 800 MWh BESS, Base Power lands US$500 million Walmart commitment",
+      "url": "https://www.energy-storage.news/us-roundup-doe-heco-loan-fpl-inaugurates-800mwh-bess-base-powers-us500-million-walmart-commitment/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12-16",
+      "summary": "Utilities take centre stage in the US: FPL inaugurated an 800MWh battery and Base Power secured a US$500 million commitment tied to Walmart."
+    },
+    {
+      "title": "AVL selected for 50 MW/500 MWh vanadium battery in Australia",
+      "url": "https://www.ess-news.com/2026/12/16/avl-selected-for-50-mw-500-mwh-vanadium-battery-in-australia/",
+      "source": "ESS News",
+      "date": "2026-12-16",
+      "summary": "Australian Vanadium's tech arm was picked for a 50MW/500MWh flow battery, ten hours of duration, a rare non-lithium project at that scale."
+    },
+    {
+      "title": "Energy storage and smart grids take centre stage in India's renewables shift",
+      "url": "https://www.energy-storage.news/energy-storage-and-smart-grids-take-centre-stage-in-indias-renewables-shift/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12-16",
+      "summary": "India's renewables buildout is increasingly a storage and grid story as batteries move to the centre of policy and procurement."
+    },
     {
       "title": "US storage sets quarterly record as prices keep falling: Wood Mackenzie/ACP",
       "url": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/",
@@ -107,55 +163,6 @@
       "summary": "An interview with JDEnergy's Americas president on the supplier's key markets and where battery technology is heading."
     },
     {
-      "title": "CATL ships its first sodium-ion storage systems",
-      "url": "https://ev.news/news/catl-ships-its-first-sodium-ion-storage-systems-9aacfc149140/",
-      "source": "ev.news",
-      "date": "2026-12-13",
-      "summary": "CATL began batch production of sodium-ion storage systems; the first shipment goes to a 100MW/400MWh pilot in Renqiu that mixes sodium-ion and LFP, with cells rated up to 15,000 cycles."
-    },
-    {
-      "title": "Germany's BESS market draws fund capital and long-term offtake",
-      "url": "https://eustor.com/article/germany-bess-fund-capital-uniper-flower",
-      "source": "EU STOR",
-      "date": "2026-12-13",
-      "summary": "Two German deals in one week: the FP Lux storage fund bought Trianel's ready-to-build 103MW/309MWh Dörpen project, and a utility signed long-term offtake for flexible battery capacity."
-    },
-    {
-      "title": "Adani Green commissions 3,510 MWh of batteries at Khavda, taking its storage past 10 GWh",
-      "url": "https://propnewstime.com/latestnewsstories/NDI1MzU=/adani-green-energy-commissions-3-510-mwh-battery-storage-projects-at-khavda-takes-capacity-past-10-gwh",
-      "source": "PropNewsTime",
-      "date": "2026-12-13",
-      "summary": "Adani Green brought another 3,510 MWh of BESS online at its Khavda renewable project in Gujarat, reaching 10,142 MWh of operational battery capacity."
-    },
-    {
-      "title": "Washington opens national security probes into battery storage imports",
-      "url": "https://cleanpowerdaily.com/daily-news/2026-12-12-clean-energy-daily-briefing",
-      "source": "CleanPowerDaily",
-      "date": "2026-12-12",
-      "summary": "The US launched tariff investigations into imported batteries and storage systems on national security grounds, per Reuters and Bloomberg, a move that could reshape storage supply chains."
-    },
-    {
-      "title": "Batteries, flexible load and a round trip",
-      "url": "https://onenergy.iannieboer.com/p/batteries-flexible-load-and-a-round",
-      "source": "Ian Nieboer",
-      "date": "2026-12-12",
-      "summary": "US developers delivered about 83% of the batteries they told the EIA to expect: the fleet grew 18.2 GW to 55.7 GW, and next year's plan implies another record."
-    },
-    {
-      "title": "Sineng Electric enables black start of 330 MW coal unit with grid-forming technology",
-      "url": "https://www.energy-storage.news/industry-updates/sineng-electric-enables-black-start-of-330-mw-coal-fired-generating-unit-with-grid-forming-technology/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-12",
-      "summary": "At Huaneng's Huangtai plant in Jinan, a grid-forming battery converter started up a 330 MW coal unit from scratch, witnessed by DNV, a first of its kind at that scale."
-    },
-    {
-      "title": "DOE commits $3 billion loan backing Hawaii battery storage buildout",
-      "url": "https://gcn.com/doe-loan-hawaii-battery-storage/23934/",
-      "source": "GCN",
-      "date": "2026-12-12",
-      "summary": "The US Department of Energy made a conditional loan commitment of up to $3 billion to Hawaiian Electric, part of it earmarked for a new 40 MW battery system on Maui."
-    },
-    {
       "title": "From MACSE to merchant? How Italy's BESS industry matured through state-backed auctions",
       "url": "https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions/",
       "source": "Energy-Storage.news",
@@ -203,13 +210,6 @@
       "source": "Circunomics",
       "date": "2026-12-11",
       "summary": "A year-in-review on rising battery prices, Germany's 54.2 GW of grid connection commitments and the coming EU battery passport."
-    },
-    {
-      "title": "Brazil tax exemptions could cut battery storage costs by 23.5%",
-      "url": "https://www.ess-news.com/2026/12/11/brazil-tax-exemptions-could-cut-battery-storage-costs-by-23-5/",
-      "source": "ESS News",
-      "date": "2026-12-11",
-      "summary": "Consultancy Greener estimates exempting BESS from ICMS and PIS/Cofins taxes would cut 2030 capital costs by 23.5% versus keeping current rates."
     }
   ]
 }
