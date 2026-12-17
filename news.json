@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "title": "EnBW plans a 2.7 GWh battery at a former German nuclear plant",
+      "url": "https://www.ess-news.com/2026/12/17/enbw-is-building-a-2-7-gwh-energy-storage-facility-in-germany-at-former-nuclear-power-plant/",
+      "source": "ESS News",
+      "date": "2026-12-17",
+      "summary": "EnBW approved a 535 MW battery at Neckarwestheim, north of Stuttgart, and plans to bring it online in 2029."
+    },
+    {
+      "title": "New Jersey awards 810 MW of grid-scale batteries across five projects",
+      "url": "https://www.ess-news.com/2026/12/17/new-jersey-awards-810-mw-of-grid-scale-batteries-to-five-projects/",
+      "source": "ESS News",
+      "date": "2026-12-17",
+      "summary": "The second round brought first-phase awards to 1,165 MW. All five projects will connect to PJM."
+    },
+    {
+      "title": "How batteries changed Australia’s National Electricity Market in 2026",
+      "url": "https://modoenergy.com/research/en/australia-nem-bess-wrapped-2026",
+      "source": "Modo Energy",
+      "date": "2026-12-17",
+      "summary": "Modo Energy finds that more batteries cut evening prices and narrowed the gap between cheap and expensive hours."
+    },
+    {
+      "title": "Arevon closes US$566 million financing for a 1 GWh California battery",
+      "url": "https://www.energy-storage.news/developer-arevon-raises-us566-million-for-in-construction-california-bess-project/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12-17",
+      "summary": "The financing backs the 250 MW Cormorant battery under construction in Daly City, California."
+    },
+    {
+      "title": "Europe’s clean power weathered a price shock, but storage still lags",
+      "url": "https://www.pveurope.eu/solar-storage/europes-clean-power-passes-stress-test-flexibility-gap-widens",
+      "source": "pv Europe",
+      "date": "2026-12-17",
+      "summary": "Eurelectric says clean power softened a fuel-price shock, but storage investment lags 2030 needs."
+    },
+    {
+      "title": "Ember co-founder launches UK startup to develop 100-hour batteries",
+      "url": "https://www.ess-news.com/2026/12/17/ember-co-founder-announces-long-duration-battery-company-plans-uk-manufacturing/",
+      "source": "ESS News",
+      "date": "2026-12-17",
+      "summary": "Yolk plans to develop containerised batteries in Surrey and says it expects a pilot in October 2027."
+    },
+    {
+      "title": "Ten shifts that shaped Great Britain’s battery market in 2026",
+      "url": "https://modoenergy.com/research/en/gb-battery-energy-storage-2026-year-review-great-britain",
+      "source": "Modo Energy",
+      "date": "2026-12-17",
+      "summary": "Modo Energy reviews changes in battery earnings, grid connections and long-duration storage policy."
+    },
     {
       "title": "Data centres are reshaping the US energy storage market. What comes next?",
       "url": "https://www.woodmac.com/news/opinion/data-centres-are-reshaping-the-us-energy-storage-market.-heres-what-comes-next",
@@ -161,55 +210,6 @@
       "source": "ESS News",
       "date": "2026-12-14",
       "summary": "An interview with JDEnergy's Americas president on the supplier's key markets and where battery technology is heading."
-    },
-    {
-      "title": "From MACSE to merchant? How Italy's BESS industry matured through state-backed auctions",
-      "url": "https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-11",
-      "summary": "Italy's second MACSE auction procured 16 GWh of long-term BESS capacity at a lower clearing price than the first; industry voices weigh what comes after the auctions."
-    },
-    {
-      "title": "Where BESS growth is accelerating: key regional market developments",
-      "url": "https://www.idtechex.com/en/research-article/where-bess-growth-is-accelerating-key-regional-market-developments/35776",
-      "source": "IDTechEx",
-      "date": "2026-12-11",
-      "summary": "IDTechEx on the different engines of storage growth: US supply-chain localisation, GWh-scale procurement in Saudi Arabia and more sophisticated support in Australia."
-    },
-    {
-      "title": "Equitix raises GBP 506 million for UK energy storage fund",
-      "url": "https://www.ess-news.com/2026/12/11/equitix-raises-gbp-506-million-for-uk-energy-storage-fund/",
-      "source": "ESS News",
-      "date": "2026-12-11",
-      "summary": "Equitix closed its UK Electricity Storage Fund at GBP 506 million with the National Wealth Fund, aimed at pulling long-term private capital into British storage."
-    },
-    {
-      "title": "Coal India wins 2.54 GWh storage project",
-      "url": "https://www.ess-news.com/2026/12/11/coal-india-wins-2-54-gwh-storage-project/",
-      "source": "ESS News",
-      "date": "2026-12-11",
-      "summary": "The state coal miner won 975 MW of solar paired with 2,540 MWh of batteries in a Rajasthan tender, at tariffs of INR 3.42-3.54/kWh."
-    },
-    {
-      "title": "Qair and CATL sign contracts for 200MW/800MWh Polish battery projects",
-      "url": "https://www.power-technology.com/news/qair-catl-contracts-200mw-800mwh-polish-battery/",
-      "source": "Power Technology",
-      "date": "2026-12-11",
-      "summary": "Qair picked CATL to supply two Polish BESS sites from the 2024 capacity auction, a more than EUR 120 million investment with 17-year indexed revenues."
-    },
-    {
-      "title": "Banpu Energy Australia acquires 300 MWh Riverina BESS for $200 million",
-      "url": "https://www.pv-magazine-australia.com/2026/12/11/banpu-energy-australia-acquires-300-mwh-riverina-bess-for-200-million/",
-      "source": "pv magazine Australia",
-      "date": "2026-12-11",
-      "summary": "Thai-owned Banpu is buying the 150 MW/300 MWh Riverina and Darling Point batteries in NSW, which hold a 10-year services agreement with Shell Energy."
-    },
-    {
-      "title": "Battery market 2026 in review: pricier storage, busier grids and a passport on schedule",
-      "url": "https://www.circunomics.com/blog/battery-market-2026-in-review-pricier-storage-busier-grids-and-a-passport-on-schedule",
-      "source": "Circunomics",
-      "date": "2026-12-11",
-      "summary": "A year-in-review on rising battery prices, Germany's 54.2 GW of grid connection commitments and the coming EU battery passport."
     }
   ]
 }
