@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "title": "Grid battery installations set to reach 368 GWh in 2026",
+      "url": "https://www.ess-news.com/2026/12/18/chinas-share-of-global-bess-falls-below-50-as-ex-china-demand-doubles-reports-benchmark/",
+      "source": "ESS News",
+      "date": "2026-12-18",
+      "summary": "Benchmark estimates global installations rose 34%, with demand outside China doubling."
+    },
+    {
+      "title": "India seeks bids for 4.8 GWh of battery storage in Ladakh",
+      "url": "https://www.energy-storage.news/solar-energy-corporation-of-india-invites-bids-for-solar-plus-storage-with-4-8gwh-bess-capacity-in-ladakh/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12-18",
+      "summary": "The tender pairs 1.2 GW of solar with four-hour batteries under 25-year power contracts."
+    },
+    {
+      "title": "Jupiter Power reaches city deal for 2.8 GWh Massachusetts battery",
+      "url": "https://www.ess-news.com/2026/12/18/jupiter-power-secures-20-year-deal-for-700-mw-us-battery-project/",
+      "source": "ESS News",
+      "date": "2026-12-18",
+      "summary": "Jupiter agreed to pay Everett $280 million over 20 years in lieu of property taxes."
+    },
+    {
+      "title": "BattMan and EDF finance four Danish batteries totaling 549 MWh",
+      "url": "https://www.ess-news.com/2026/12/18/battman-energy-edf-secure-financing-for-549-mwh-danish-battery-portfolio/",
+      "source": "ESS News",
+      "date": "2026-12-18",
+      "summary": "The four batteries are under construction and are due to come online in stages in 2027."
+    },
+    {
+      "title": "Battery trading: balancing near-term revenue and battery life",
+      "url": "https://www.hitachienergy.com/es/es/news-and-events/blogs/2026/12/bess-trading-an-integrated-approach",
+      "source": "Hitachi Energy",
+      "date": "2026-12-18",
+      "summary": "A vendor perspective on weighing trading opportunities against wear and operating limits."
+    },
+    {
+      "title": "Hithium unveils a 10 MWh battery container",
+      "url": "https://www.ess-news.com/2026/12/18/hithium-unveils-10-mwh-battery-container-and-10-mw-grid-forming-converter/",
+      "source": "ESS News",
+      "date": "2026-12-18",
+      "summary": "The new container and a grid-forming power converter are due for mass production in late 2027."
+    },
+    {
+      "title": "BW ESS chief on European growth and battery suppliers",
+      "url": "https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12-18",
+      "summary": "Erik Strømsø discusses the company’s expansion, Italian auction returns and supplier consolidation."
+    },
     {
       "title": "EnBW plans a 2.7 GWh battery at a former German nuclear plant",
       "url": "https://www.ess-news.com/2026/12/17/enbw-is-building-a-2-7-gwh-energy-storage-facility-in-germany-at-former-nuclear-power-plant/",
@@ -161,55 +210,6 @@
       "source": "EDF Climate 411",
       "date": "2026-12-14",
       "summary": "The Environmental Defense Fund on how batteries reshaped California's evening peaks, and what has to come next."
-    },
-    {
-      "title": "Rystad forecasts 159 GW of new battery storage and 462 GW of solar in 2027",
-      "url": "https://www.ess-news.com/2026/12/14/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
-      "source": "ESS News",
-      "date": "2026-12-14",
-      "summary": "Rystad Energy expects another record year in 2027 and says rising battery penetration will keep reshaping daily power price patterns."
-    },
-    {
-      "title": "Who won Brazil's 3 GW of battery contracts and what it means for the next auction",
-      "url": "https://modoenergy.com/research/en/brazil-lrcap-bess-auction-results-winners",
-      "source": "Modo Energy",
-      "date": "2026-12-14",
-      "summary": "Modo Energy breaks down the winners of Brazil's first storage auction and the signals it sends for the next round."
-    },
-    {
-      "title": "Where investors will find battery returns, and where they won't",
-      "url": "https://www.rechargenews.com/opinion/where-investors-will-find-battery-returns-and-where-they-wont/2-1-2086386",
-      "source": "Recharge",
-      "date": "2026-12-14",
-      "summary": "A Recharge opinion piece on which storage markets still reward investors and which are getting crowded."
-    },
-    {
-      "title": "EU bank lends $200 million for 400 MW of batteries in Chile",
-      "url": "https://www.ess-news.com/2026/12/14/eu-bank-lends-200-million-for-400-mw-of-batteries-in-chile/",
-      "source": "ESS News",
-      "date": "2026-12-14",
-      "summary": "The European Investment Bank signed a $200 million loan with Enel Chile for three utility-scale battery projects in the north and grid upgrades in Santiago."
-    },
-    {
-      "title": "SPC Energy establishes production of cylindrical sodium-ion battery cells in Germany",
-      "url": "https://www.ess-news.com/2026/12/14/spc-energy-establishes-production-of-cylindrical-sodium-ion-battery-cells-in-germany/",
-      "source": "ESS News",
-      "date": "2026-12-14",
-      "summary": "Days after CATL's first sodium-ion storage shipment, a German manufacturer started making cylindrical sodium-ion cells domestically."
-    },
-    {
-      "title": "Maharashtra discom issues 4 GWh BESS tender with four-hour storage",
-      "url": "https://www.saurenergy.com/solar-energy-news/maharashtra-discom-issues-4-gwh-bess-tender-with-four-hour-storage-one-cycle-12906187",
-      "source": "SaurEnergy",
-      "date": "2026-12-14",
-      "summary": "MSEDCL tendered 4 GWh of battery storage with four-hour discharge; technical bids are due by January 6, 2027."
-    },
-    {
-      "title": "Storage is becoming a mandatory, supplementary asset for the grid",
-      "url": "https://www.ess-news.com/2026/12/14/storage-is-becoming-a-mandatory-supplementary-asset-for-the-grid/",
-      "source": "ESS News",
-      "date": "2026-12-14",
-      "summary": "An interview with JDEnergy's Americas president on the supplier's key markets and where battery technology is heading."
     }
   ]
 }
