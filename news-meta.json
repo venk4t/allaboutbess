@@ -1,4 +1,20 @@
 {
+  "https://www.theenergypost.com/entra-en-operacion-en-argentina-alma-sur-la-primera-central-de-almacenamiento-en-baterias-a-gran-escala-del-programa-almagba/": {
+    "image": null,
+    "date": "2026-12-19"
+  },
+  "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy/": {
+    "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23569.jpeg",
+    "date": "2026-12-19"
+  },
+  "https://microgridmedia.com/salinas-solar-bess-puerto-rico-grid-interconnection/": {
+    "image": null,
+    "date": null
+  },
+  "https://www.npr.org/2026/12/19/nx-s1-6085461/batteries-are-powering-up-the-electrical-grid": {
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x3213+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7e%2F54%2F3af2f7f34434a23c1e933f622375%2Ff4cb4421-2d94-4175-816b-f10bbbba51ce.jpg",
+    "date": null
+  },
   "https://www.ess-news.com/2026/12/18/chinas-share-of-global-bess-falls-below-50-as-ex-china-demand-doubles-reports-benchmark/": {
     "image": "https://www.ess-news.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-142416.png",
     "date": "2026-12-18"
@@ -102,21 +118,5 @@
   "https://www.energy-storage.news/the-investment-case-meets-reality-managing-value-in-a-maturing-uk-bess-market/": {
     "image": null,
     "date": null
-  },
-  "https://www.energy-storage.news/stem-inc-doubles-down-on-software-strategy-despite-going-concern-doubts/": {
-    "image": null,
-    "date": null
-  },
-  "https://www.ess-news.com/2026/12/15/africa-to-add-over-1-5-gw-of-batteries-in-2026/": {
-    "image": "https://www.ess-news.com/wp-content/uploads/2026/08/quorn-park-bess.jpg",
-    "date": "2026-12-15"
-  },
-  "https://www.energy-storage.news/energy-vault-aemo-connection-approval-1gwh-stoney-creek-bess-nsw-australia/": {
-    "image": null,
-    "date": null
-  },
-  "https://blogs.edf.org/climate411/2026/12/14/how-batteries-transformed-californias-grid-and-why-clean-firm-resources-are-next/": {
-    "image": "https://blogs.edf.org/climate411/wp-content/blogs.dir/7/files//CA-Electric-Grid.jpg",
-    "date": "2026-12-14"
   }
 }

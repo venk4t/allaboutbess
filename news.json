@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
+    {
+      "title": "Argentina brings 90 MW Alma Sur battery online near Buenos Aires",
+      "url": "https://www.theenergypost.com/entra-en-operacion-en-argentina-alma-sur-la-primera-central-de-almacenamiento-en-baterias-a-gran-escala-del-programa-almagba/",
+      "source": "The Energy Post",
+      "date": "2026-12-19",
+      "summary": "The Dock Sud battery supplies backup power to the Buenos Aires grid during peak demand."
+    },
+    {
+      "title": "Negative power prices open new opportunities for batteries in Italy",
+      "url": "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy/",
+      "source": "pv magazine",
+      "date": "2026-12-19",
+      "summary": "Italy’s day-ahead power market saw its first negative prices in some zones on October 14."
+    },
+    {
+      "title": "Puerto Rico connects 175 MW Salinas battery for testing",
+      "url": "https://microgridmedia.com/salinas-solar-bess-puerto-rico-grid-interconnection/",
+      "source": "Microgrid Media",
+      "date": "2026-12-19",
+      "summary": "The battery and its 120 MW solar plant are connected. Commercial operation has not begun."
+    },
+    {
+      "title": "How home batteries and used EV batteries can help the grid",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6085461/batteries-are-powering-up-the-electrical-grid",
+      "source": "NPR",
+      "date": "2026-12-19",
+      "summary": "Here & Now explores backup power at home and how used electric-car batteries can serve the grid."
+    },
     {
       "title": "Grid battery installations set to reach 368 GWh in 2026",
       "url": "https://www.ess-news.com/2026/12/18/chinas-share-of-global-bess-falls-below-50-as-ex-china-demand-doubles-reports-benchmark/",
@@ -182,34 +210,6 @@
       "source": "Energy-Storage.news",
       "date": "2026-12-15",
       "summary": "Guest blog: as the UK market matures, the gap between investment assumptions and market reality is squeezing returns and forcing a rethink of asset management."
-    },
-    {
-      "title": "Stem Inc doubles down on software strategy despite going-concern doubts",
-      "url": "https://www.energy-storage.news/stem-inc-doubles-down-on-software-strategy-despite-going-concern-doubts/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-15",
-      "summary": "The storage software pioneer is leaning harder into its software pivot even as auditors raise going-concern questions."
-    },
-    {
-      "title": "Africa to add over 1.5 GW of batteries in 2026",
-      "url": "https://www.ess-news.com/2026/12/15/africa-to-add-over-1-5-gw-of-batteries-in-2026/",
-      "source": "ESS News",
-      "date": "2026-12-15",
-      "summary": "Africa's battery storage build is accelerating, with more than 1.5 GW expected to come online this year."
-    },
-    {
-      "title": "Energy Vault gets AEMO connection approval for 1 GWh BESS in New South Wales",
-      "url": "https://www.energy-storage.news/energy-vault-aemo-connection-approval-1gwh-stoney-creek-bess-nsw-australia/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-15",
-      "summary": "AEMO approved the grid connection for Energy Vault and Enervest's 125MW/1,000MWh eight-hour Stoney Creek project near Narrabri."
-    },
-    {
-      "title": "How batteries transformed California's grid, and why clean firm resources are next",
-      "url": "https://blogs.edf.org/climate411/2026/12/14/how-batteries-transformed-californias-grid-and-why-clean-firm-resources-are-next/",
-      "source": "EDF Climate 411",
-      "date": "2026-12-14",
-      "summary": "The Environmental Defense Fund on how batteries reshaped California's evening peaks, and what has to come next."
     }
   ]
 }
