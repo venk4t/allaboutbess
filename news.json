@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "title": "New South Wales battery project clears review of revised plans",
+      "url": "https://reneweconomy.com.au/big-battery-project-gets-approval-for-tweaks-to-storage-capacity-and-network-connection/",
+      "source": "RenewEconomy",
+      "date": "2026-12-20",
+      "summary": "The Upper Hunter project revised its grid connection and listed 920 MWh of installed capacity."
+    },
+    {
+      "title": "North Dakota approves 200 MW Harmony battery",
+      "url": "https://kiowacountypress.net/content/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-data-center",
+      "source": "North Dakota Monitor via Kiowa County Press",
+      "date": "2026-12-20",
+      "summary": "The four-hour battery will sit next to a 200 MW solar farm already under construction."
+    },
+    {
+      "title": "Painesville breaks ground on Ohio solar and battery project",
+      "url": "https://spectrumnews1.com/oh/toledo/news/2026/12/20/paineville--solar--project--renewable-energy--cuyahoga-county",
+      "source": "Spectrum News 1",
+      "date": "2026-12-20",
+      "summary": "The city plans a 20 MW battery as it moves away from its century-old coal plant."
+    },
     {
       "title": "Argentina brings 90 MW Alma Sur battery online near Buenos Aires",
       "url": "https://www.theenergypost.com/entra-en-operacion-en-argentina-alma-sur-la-primera-central-de-almacenamiento-en-baterias-a-gran-escala-del-programa-almagba/",
@@ -189,27 +210,6 @@
       "source": "Utility Dive",
       "date": "2026-12-15",
       "summary": "The US deployed 6.7 GW/16.2 GWh of storage in Q3 2026, a quarterly record, with utility-scale projects leading, per Wood Mackenzie and the American Clean Power Association."
-    },
-    {
-      "title": "Aypa Power receives approval for 9.2 GWh California BESS",
-      "url": "https://www.energy-storage.news/aypa-power-receives-county-approval-for-9-2gwh-california-bess-project/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-15",
-      "summary": "Kern County signed off on Aypa's 1,150MW/9,200MWh Euismod project, one of the largest battery approvals in California to date."
-    },
-    {
-      "title": "Window 1 LDES will cut 2-5 GW of merchant battery build",
-      "url": "https://modoenergy.com/research/en/gb-ldes-window-1-impact-merchant-battery-revenues-buildout-spreads",
-      "source": "Modo Energy",
-      "date": "2026-12-15",
-      "summary": "Modo Energy estimates Great Britain's first long-duration storage cap-and-floor window will displace 2-5 GW of merchant battery construction."
-    },
-    {
-      "title": "The investment case meets reality: managing value in a maturing UK BESS market",
-      "url": "https://www.energy-storage.news/the-investment-case-meets-reality-managing-value-in-a-maturing-uk-bess-market/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-15",
-      "summary": "Guest blog: as the UK market matures, the gap between investment assumptions and market reality is squeezing returns and forcing a rethink of asset management."
     }
   ]
 }
