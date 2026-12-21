@@ -1,4 +1,32 @@
 {
+  "https://www.energy-storage.news/turkiye-made-energy-storage-the-price-of-grid-access-heres-what-four-years-of-data-since-shows/": {
+    "image": "https://www.energy-storage.news/wp-content/uploads/2026/12/Figure1_Turkiye_storage_duration-1024x576.png",
+    "date": "2026-12-21"
+  },
+  "https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid/": {
+    "image": "https://www.energy-storage.news/wp-content/uploads/2026/12/dominican-abinader-adre-1024x576.jpeg",
+    "date": "2026-12-21"
+  },
+  "https://www.ess-news.com/2026/12/21/uk-government-pauses-grid-connection-offers-beyond-2030/": {
+    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/Electricity_Substation_near_Gartcosh_-_geograph.org_.uk_-_127412.jpg",
+    "date": "2026-12-21"
+  },
+  "https://www.energy-storage.news/leag-and-hyperstrong-partner-for-second-1-6gwh-bess-in-germany/": {
+    "image": null,
+    "date": "2026-12-21"
+  },
+  "https://www.ess-news.com/2026/12/21/fire-at-flatland-battery-energy-storage-system-in-arizona/": {
+    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/flatland-bess.jpg",
+    "date": "2026-12-21"
+  },
+  "https://www.ess-news.com/2026/12/21/spain-advances-315-mw-of-battery-storage-projects-in-one-week/": {
+    "image": null,
+    "date": "2026-12-21"
+  },
+  "https://www.mercomindia.com/delhi-regulator-clears-bidding-for-65-mw-130-mwh-battery-storage-projects": {
+    "image": null,
+    "date": "2026-12-21"
+  },
   "https://reneweconomy.com.au/big-battery-project-gets-approval-for-tweaks-to-storage-capacity-and-network-connection/": {
     "image": "https://reneweconomy.com.au/wp-content/uploads/2025/11/Upper-Hunter-battery-energy-storage-system.jpg",
     "date": "2026-12-20"
@@ -90,33 +118,5 @@
   "https://www.ess-news.com/2026/12/16/mitnetz-signs-flexible-grid-deals-for-four-german-batteries-totaling-295-mw/": {
     "image": "https://www.ess-news.com/wp-content/uploads/2024/05/Bundestag.jpg",
     "date": "2026-12-16"
-  },
-  "https://www.ess-news.com/2026/12/16/frankfurt-airport-is-looking-for-partners-to-build-a-5-hour-bess/": {
-    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/Next2Sun-Anlage-Frankfurt_Flughafen_vertikale_Aufstaenderung_Module-e1761131562949.jpeg",
-    "date": "2026-12-16"
-  },
-  "https://www.energy-storage.news/teslas-solid-state-transformer-got-everybodys-attention-how-does-it-compare-to-other-ssts/": {
-    "image": null,
-    "date": null
-  },
-  "https://www.energy-storage.news/owner-operators-complete-c-600mwh-of-bess-projects-in-belgium-netherlands-estonia-and-latvia/": {
-    "image": null,
-    "date": null
-  },
-  "https://www.energy-storage.news/us-roundup-doe-heco-loan-fpl-inaugurates-800mwh-bess-base-powers-us500-million-walmart-commitment/": {
-    "image": null,
-    "date": null
-  },
-  "https://www.ess-news.com/2026/12/16/avl-selected-for-50-mw-500-mwh-vanadium-battery-in-australia/": {
-    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/Kalgoolie-battery-render.jpg",
-    "date": "2026-12-16"
-  },
-  "https://www.energy-storage.news/energy-storage-and-smart-grids-take-centre-stage-in-indias-renewables-shift/": {
-    "image": null,
-    "date": null
-  },
-  "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/": {
-    "image": "https://imgproxy.divecdn.com/TxzGzqjHgg6on2P6gn6nKuDRuwHY6_ClN6PiGeMTl8Q/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JbnRlcnNlY3RfUG93ZXIuanBn.webp",
-    "date": null
   }
 }

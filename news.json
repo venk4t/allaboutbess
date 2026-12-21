@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "title": "What Türkiye gained by tying grid access to batteries",
+      "url": "https://www.energy-storage.news/turkiye-made-energy-storage-the-price-of-grid-access-heres-what-four-years-of-data-since-shows/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12-21",
+      "summary": "An analysis of licensing data finds 35 GW proposed and only 0.4 GW listed as operating."
+    },
+    {
+      "title": "Dominican Republic opens its first large battery on the main grid",
+      "url": "https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12-21",
+      "summary": "The first 47 MW phase of the 138 MW storage project is now in commercial operation."
+    },
+    {
+      "title": "Great Britain pauses grid connection offers for dates after 2030",
+      "url": "https://www.ess-news.com/2026/12/21/uk-government-pauses-grid-connection-offers-beyond-2030/",
+      "source": "ESS News",
+      "date": "2026-12-21",
+      "summary": "Ministers ordered a reset after finding more projects in the queue than the country plans to build."
+    },
+    {
+      "title": "LEAG and HyperStrong plan a 1.6 GWh battery at Mehrum",
+      "url": "https://www.energy-storage.news/leag-and-hyperstrong-partner-for-second-1-6gwh-bess-in-germany/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12-21",
+      "summary": "The 400 MW four-hour battery is planned for a former coal power site in Germany."
+    },
+    {
+      "title": "Fire at Arizona’s Flatland storage site brought under control",
+      "url": "https://www.ess-news.com/2026/12/21/fire-at-flatland-battery-energy-storage-system-in-arizona/",
+      "source": "ESS News",
+      "date": "2026-12-21",
+      "summary": "No injuries were reported. The report points to a suspected transformer fire."
+    },
+    {
+      "title": "Spanish regulatory filings cover more than 315 MW of batteries",
+      "url": "https://www.ess-news.com/2026/12/21/spain-advances-315-mw-of-battery-storage-projects-in-one-week/",
+      "source": "ESS News",
+      "date": "2026-12-21",
+      "summary": "The filings span six regions and include a proposed 621.9 MWh project in Toledo."
+    },
+    {
+      "title": "Delhi regulator clears bidding for 130 MWh of battery storage",
+      "url": "https://www.mercomindia.com/delhi-regulator-clears-bidding-for-65-mw-130-mwh-battery-storage-projects",
+      "source": "Mercom India",
+      "date": "2026-12-21",
+      "summary": "BSES Yamuna Power has in-principle approval to seek bids for 65 MW of two-hour storage."
+    },
     {
       "title": "New South Wales battery project clears review of revised plans",
       "url": "https://reneweconomy.com.au/big-battery-project-gets-approval-for-tweaks-to-storage-capacity-and-network-connection/",
@@ -161,55 +210,6 @@
       "source": "ESS News",
       "date": "2026-12-16",
       "summary": "Distribution operator Mitnetz signed flexible connection agreements for four standalone batteries in Saxony and Saxony-Anhalt, the first due online in January 2027."
-    },
-    {
-      "title": "Frankfurt Airport is looking for partners to build a 5-hour BESS",
-      "url": "https://www.ess-news.com/2026/12/16/frankfurt-airport-is-looking-for-partners-to-build-a-5-hour-bess/",
-      "source": "ESS News",
-      "date": "2026-12-16",
-      "summary": "Frankfurt Airport wants partners for a five-hour battery on site, a sign that big power users are moving into storage."
-    },
-    {
-      "title": "Tesla's solid-state transformer: how does it compare to other SSTs?",
-      "url": "https://www.energy-storage.news/teslas-solid-state-transformer-got-everybodys-attention-how-does-it-compare-to-other-ssts/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-16",
-      "summary": "Tesla's solid-state transformer got attention this week; here is how it stacks up against rival designs."
-    },
-    {
-      "title": "Saft, Alfen and others complete c.600 MWh of BESS in Belgium, Netherlands, Estonia and Latvia",
-      "url": "https://www.energy-storage.news/owner-operators-complete-c-600mwh-of-bess-projects-in-belgium-netherlands-estonia-and-latvia/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-16",
-      "summary": "A wave of European completions: TotalEnergies and Saft inaugurated a 25MW/75MWh site in Belgium, with Alfen and others finishing projects across three more countries."
-    },
-    {
-      "title": "US roundup: FPL inaugurates 800 MWh BESS, Base Power lands US$500 million Walmart commitment",
-      "url": "https://www.energy-storage.news/us-roundup-doe-heco-loan-fpl-inaugurates-800mwh-bess-base-powers-us500-million-walmart-commitment/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-16",
-      "summary": "Utilities take centre stage in the US: FPL inaugurated an 800MWh battery and Base Power secured a US$500 million commitment tied to Walmart."
-    },
-    {
-      "title": "AVL selected for 50 MW/500 MWh vanadium battery in Australia",
-      "url": "https://www.ess-news.com/2026/12/16/avl-selected-for-50-mw-500-mwh-vanadium-battery-in-australia/",
-      "source": "ESS News",
-      "date": "2026-12-16",
-      "summary": "Australian Vanadium's tech arm was picked for a 50MW/500MWh flow battery, ten hours of duration, a rare non-lithium project at that scale."
-    },
-    {
-      "title": "Energy storage and smart grids take centre stage in India's renewables shift",
-      "url": "https://www.energy-storage.news/energy-storage-and-smart-grids-take-centre-stage-in-indias-renewables-shift/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-16",
-      "summary": "India's renewables buildout is increasingly a storage and grid story as batteries move to the centre of policy and procurement."
-    },
-    {
-      "title": "US storage sets quarterly record as prices keep falling: Wood Mackenzie/ACP",
-      "url": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/",
-      "source": "Utility Dive",
-      "date": "2026-12-15",
-      "summary": "The US deployed 6.7 GW/16.2 GWh of storage in Q3 2026, a quarterly record, with utility-scale projects leading, per Wood Mackenzie and the American Clean Power Association."
     }
   ]
 }
