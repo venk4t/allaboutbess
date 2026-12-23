@@ -1,4 +1,32 @@
 {
+  "https://www.ess-news.com/2026/12/23/italy-awards-12-gw-of-battery-storage-in-record-2028-capacity-market-auction/": {
+    "image": "https://www.ess-news.com/wp-content/uploads/2026/06/italy-florence.jpg",
+    "date": "2026-12-23"
+  },
+  "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/": {
+    "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/03040-03_Bundesnetzagentur.jpg",
+    "date": "2026-12-23"
+  },
+  "https://www.eib.org/en/press/all/2026-537-eib-supports-with-c-eur150-million-construction-of-large-scale-energy-storage-by-poland-s-largest-utility-pge": {
+    "image": "https://www.eib.org/photos/rs/6b2a450ed20aac57d8102d90/largeprvw/image.jpg",
+    "date": "2026-12-23"
+  },
+  "https://www.ess-news.com/2026/12/23/edp-secures-grid-connection-for-450-mw-1-8-gwh-bess-in-australia/": {
+    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/edp-solar-sheep-scaled-1-2048x1367-1.jpeg",
+    "date": "2026-12-23"
+  },
+  "https://ieefa.org/resources/economics-indias-standalone-battery-storage-projects": {
+    "image": null,
+    "date": "2026-12-23"
+  },
+  "https://www.ess-news.com/2026/12/23/spain-defines-firm-capacity-rules-for-batteries-in-new-capacity-market/": {
+    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/7cc6a2c6a90d4478a84e1b3b6ab70259-1024x576-1.jpg",
+    "date": "2026-12-23"
+  },
+  "https://www.ess-news.com/2026/12/23/bnefs-jenny-chase-on-bess-prices-to-fall-build-out-forecasts-match-problems-of-solars-early-days/": {
+    "image": "https://www.ess-news.com/wp-content/uploads/2026/05/bloombergnef-1h-2026-ess.jpg",
+    "date": "2026-12-23"
+  },
   "https://reneweconomy.com.au/more-battery-discharge-records-set-in-evening-peak-as-yet-another-heatwave-sweeps-across-main-grid/": {
     "image": "https://reneweconomy.com.au/wp-content/uploads/2026/12/sun-view1.jpg",
     "date": "2026-12-22"
@@ -90,33 +118,5 @@
   "https://www.energy-storage.news/solar-energy-corporation-of-india-invites-bids-for-solar-plus-storage-with-4-8gwh-bess-capacity-in-ladakh/": {
     "image": null,
     "date": null
-  },
-  "https://www.ess-news.com/2026/12/18/jupiter-power-secures-20-year-deal-for-700-mw-us-battery-project/": {
-    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/exxon-tank-everett-ma.jpg",
-    "date": "2026-12-18"
-  },
-  "https://www.ess-news.com/2026/12/18/battman-energy-edf-secure-financing-for-549-mwh-danish-battery-portfolio/": {
-    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/denmark.jpg",
-    "date": "2026-12-18"
-  },
-  "https://www.hitachienergy.com/es/es/news-and-events/blogs/2026/12/bess-trading-an-integrated-approach": {
-    "image": "https://dynamicassets.hitachienergy.com/adobe/assets/urn:aaid:aem:91bb89f6-cd7f-46f9-8004-3ae439442441/as/image_resized-1-.jpg?width=1440&height=810&smartcrop=16-9",
-    "date": null
-  },
-  "https://www.ess-news.com/2026/12/18/hithium-unveils-10-mwh-battery-container-and-10-mw-grid-forming-converter/": {
-    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/HiTHIUM-∞Power-10-MWh-container.jpg",
-    "date": "2026-12-18"
-  },
-  "https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation/": {
-    "image": "https://www.energy-storage.news/wp-content/uploads/2026/02/Screenshot-2026-02-27-102001-1024x586.jpg",
-    "date": null
-  },
-  "https://www.ess-news.com/2026/12/17/enbw-is-building-a-2-7-gwh-energy-storage-facility-in-germany-at-former-nuclear-power-plant/": {
-    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/20261217-vis-batterspeicher-neckarwesth_1797473116759_KI_EnBW.jpg",
-    "date": "2026-12-17"
-  },
-  "https://www.ess-news.com/2026/12/17/new-jersey-awards-810-mw-of-grid-scale-batteries-to-five-projects/": {
-    "image": "https://www.ess-news.com/wp-content/uploads/2025/06/New-Jersey.jpg",
-    "date": "2026-12-17"
   }
 }
