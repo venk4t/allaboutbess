@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "title": "India's commissioned battery storage jumps to 21 GWh in 2026",
+      "url": "https://www.pv-magazine-india.com/2026/12/24/india-commissioned-bess-capacity-2026/",
+      "source": "pv magazine India",
+      "date": "2026-12-24",
+      "summary": "Merchant-led projects made up 17.7 GWh of the 20.2 GWh commissioned this year, IESA's annual report says, up from 0.8 GWh in total at the end of 2025."
+    },
+    {
+      "title": "Statkraft approves its largest solar-plus-battery project worldwide, in Chile",
+      "url": "https://blog.investchile.gob.cl/en/https/blog.investchile.gob.cl/en/statkraft-approves-investment",
+      "source": "InvestChile",
+      "date": "2026-12-24",
+      "summary": "The Pauna project in Antofagasta pairs 116 MWac of solar with a 400 MW battery providing four hours of storage."
+    },
+    {
+      "title": "Hithium and Rept Battero sign BESS deals in Thailand and Japan",
+      "url": "https://www.energy-storage.news/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12-24",
+      "summary": "Hithium agreed 495 MWh across six Thai sites with GULF, its first large project there, while Rept Battero signed a 1 GWh sales agreement with Japan's Hanwa."
+    },
+    {
+      "title": "YESS Power signs 140 MW / 280 MWh battery contract in Romania",
+      "url": "https://www.energy-storage.news/industry-updates/cubenergy-to-supply-technology-for-yess-power-project-in-romania/",
+      "source": "Energy-Storage.news",
+      "date": "2026-12-24",
+      "summary": "The standalone project near Calafat is due online in June 2027, with Cubenergy supplying the technology for developer ASLAN Energy."
+    },
+    {
+      "title": "Korean battery makers push deeper into US storage as AI demand surges",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20261224/battery-makers-ramp-up-us-ess-push-as-ai-power-demand-surges",
+      "source": "The Korea Times",
+      "date": "2026-12-24",
+      "summary": "Samsung SDI has passed 120 GWh of ESS orders this year, including a 16 GWh deal with Jupiter Power, while LG Energy Solution and SK On chase their own targets."
+    },
+    {
+      "title": "Grenergy files 900 MWh Chilean battery alongside 189 MWp of solar",
+      "url": "https://energiafutura.cl/en/news/grenergy-files-carrizalillo-189-mwp-solar-and-900-mwh-battery-project-in-vallenar-for-us-227-million",
+      "source": "Energia Futura",
+      "date": "2026-12-24",
+      "summary": "The $227 million Carrizalillo project in Atacama pairs a 150 MW, six-hour lithium-ion system with solar and has entered Chile's environmental review."
+    },
+    {
+      "title": "DOE proposes case-by-case review of foreign grid equipment",
+      "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+      "source": "Utility Dive",
+      "date": "2026-12-24",
+      "summary": "The draft rule would let the Energy Department review and potentially block foreign-made equipment on the bulk power system, without naming banned categories."
+    },
     {
       "title": "Italy awards batteries 12 GW of nameplate capacity in 2028 auction",
       "url": "https://www.ess-news.com/2026/12/23/italy-awards-12-gw-of-battery-storage-in-record-2028-capacity-market-auction/",
@@ -161,55 +210,6 @@
       "source": "North Dakota Monitor via Kiowa County Press",
       "date": "2026-12-20",
       "summary": "The four-hour battery will sit next to a 200 MW solar farm already under construction."
-    },
-    {
-      "title": "Painesville breaks ground on Ohio solar and battery project",
-      "url": "https://spectrumnews1.com/oh/toledo/news/2026/12/20/paineville--solar--project--renewable-energy--cuyahoga-county",
-      "source": "Spectrum News 1",
-      "date": "2026-12-20",
-      "summary": "The city plans a 20 MW battery as it moves away from its century-old coal plant."
-    },
-    {
-      "title": "Argentina brings 90 MW Alma Sur battery online near Buenos Aires",
-      "url": "https://www.theenergypost.com/entra-en-operacion-en-argentina-alma-sur-la-primera-central-de-almacenamiento-en-baterias-a-gran-escala-del-programa-almagba/",
-      "source": "The Energy Post",
-      "date": "2026-12-19",
-      "summary": "The Dock Sud battery supplies backup power to the Buenos Aires grid during peak demand."
-    },
-    {
-      "title": "Negative power prices open new opportunities for batteries in Italy",
-      "url": "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy/",
-      "source": "pv magazine",
-      "date": "2026-12-19",
-      "summary": "Italy’s day-ahead power market saw its first negative prices in some zones on October 14."
-    },
-    {
-      "title": "Puerto Rico connects 175 MW Salinas battery for testing",
-      "url": "https://microgridmedia.com/salinas-solar-bess-puerto-rico-grid-interconnection/",
-      "source": "Microgrid Media",
-      "date": "2026-12-19",
-      "summary": "The battery and its 120 MW solar plant are connected. Commercial operation has not begun."
-    },
-    {
-      "title": "How home batteries and used EV batteries can help the grid",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6085461/batteries-are-powering-up-the-electrical-grid",
-      "source": "NPR",
-      "date": "2026-12-19",
-      "summary": "Here & Now explores backup power at home and how used electric-car batteries can serve the grid."
-    },
-    {
-      "title": "Grid battery installations set to reach 368 GWh in 2026",
-      "url": "https://www.ess-news.com/2026/12/18/chinas-share-of-global-bess-falls-below-50-as-ex-china-demand-doubles-reports-benchmark/",
-      "source": "ESS News",
-      "date": "2026-12-18",
-      "summary": "Benchmark estimates global installations rose 34%, with demand outside China doubling."
-    },
-    {
-      "title": "India seeks bids for 4.8 GWh of battery storage in Ladakh",
-      "url": "https://www.energy-storage.news/solar-energy-corporation-of-india-invites-bids-for-solar-plus-storage-with-4-8gwh-bess-capacity-in-ladakh/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-18",
-      "summary": "The tender pairs 1.2 GW of solar with four-hour batteries under 25-year power contracts."
     }
   ]
 }
