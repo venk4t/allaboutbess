@@ -1,12 +1,47 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "title": "Italy's battery tolling market stirs as three deals top 500 MW in a day",
+      "url": "https://en.ilsole24ore.com/art/erg-edison-and-sonnedix-batteries-operations-totalling-over-500-megawatts-a-day-AJ2JctvC",
+      "source": "Il Sole 24 Ore",
+      "date": "2026-12-24",
+      "summary": "ERG signed ten-year BKW tolling for 162 MW, Edison took 100 MW from Zelestra for 15 years and Sonnedix bought a 250 MW project, days after Terna's auction."
+    },
+    {
+      "title": "Tokyo Gas signs 20-year offtake for a 202 MWh battery in Miyazaki",
+      "url": "https://renewablesnow.com/news/hexa-agrees-49-mw-energy-storage-offtake-with-tokyo-gas-in-miyazaki-1307425/",
+      "source": "Renewables Now",
+      "date": "2026-12-25",
+      "summary": "Hexa Energy Services will develop and own the 49.1 MW / 202.1 MWh project and Tokyo Gas will run it, with commercial operation targeted for fiscal 2030."
+    },
+    {
+      "title": "ENGIE wins 300 MW of battery-backed peak power in India",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/engie-bags-300-mw-battery-backed-renewable-energy-projects-in-india/137034008",
+      "source": "ETEnergyworld",
+      "date": "2026-12-25",
+      "summary": "One award came through India's first contract-for-difference tender, with 150 MW supplied from batteries for two hours, lifting ENGIE's 2026 Indian contracting to 600 MW."
+    },
+    {
+      "title": "UK approves 391 MW Lincolnshire solar plant with a 480 MWh battery",
+      "url": "https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire/",
+      "source": "pv magazine",
+      "date": "2026-12-24",
+      "summary": "Fosse Green, a Windel Energy and Recurrent Energy joint venture, won a development consent order through the UK's national infrastructure process."
+    },
+    {
+      "title": "Western Australia picks AVL for a 50 MW / 500 MWh vanadium battery",
+      "url": "https://ldes.cc/article/avl-kalgoorlie-50mw-500mwh-vanadium-flow-battery-preferred-proponent",
+      "source": "LDES Hub",
+      "date": "2026-12-25",
+      "summary": "The Kalgoorlie project would run about ten hours and would be Australia's largest vanadium flow battery, but AVL is only preferred proponent for talks on up to A$150 million."
+    },
     {
       "title": "India's commissioned battery storage reaches 21 GWh in 2026",
       "url": "https://www.pv-magazine-india.com/2026/12/24/india-commissioned-bess-capacity-2026/",
       "source": "pv magazine India",
       "date": "2026-12-24",
-      "summary": "Cumulative capacity hit 21 GWh, up from 0.8 GWh a year earlier; merchant projects made up 17.7 GWh of the 20.2 GWh commissioned during 2026, IESA says."
+      "summary": "Cumulative capacity is 21 GWh, from 0.8 GWh a year ago, with 20.2 GWh added in 2026, IESA says."
     },
     {
       "title": "Statkraft approves its largest solar-plus-battery project worldwide, in Chile",
@@ -175,41 +210,6 @@
       "source": "Energy-Storage.news",
       "date": "2026-12-21",
       "summary": "The 400 MW four-hour battery is planned for a former coal power site in Germany."
-    },
-    {
-      "title": "Fire at Arizona’s Flatland storage site brought under control",
-      "url": "https://www.ess-news.com/2026/12/21/fire-at-flatland-battery-energy-storage-system-in-arizona/",
-      "source": "ESS News",
-      "date": "2026-12-21",
-      "summary": "No injuries were reported. The report points to a suspected transformer fire."
-    },
-    {
-      "title": "Spanish regulatory filings cover more than 315 MW of batteries",
-      "url": "https://www.ess-news.com/2026/12/21/spain-advances-315-mw-of-battery-storage-projects-in-one-week/",
-      "source": "ESS News",
-      "date": "2026-12-21",
-      "summary": "The filings span six regions and include a proposed 621.9 MWh project in Toledo."
-    },
-    {
-      "title": "Delhi regulator clears bidding for 130 MWh of battery storage",
-      "url": "https://www.mercomindia.com/delhi-regulator-clears-bidding-for-65-mw-130-mwh-battery-storage-projects",
-      "source": "Mercom India",
-      "date": "2026-12-21",
-      "summary": "BSES Yamuna Power has in-principle approval to seek bids for 65 MW of two-hour storage."
-    },
-    {
-      "title": "New South Wales battery project clears review of revised plans",
-      "url": "https://reneweconomy.com.au/big-battery-project-gets-approval-for-tweaks-to-storage-capacity-and-network-connection/",
-      "source": "RenewEconomy",
-      "date": "2026-12-20",
-      "summary": "The Upper Hunter project revised its grid connection and listed 920 MWh of installed capacity."
-    },
-    {
-      "title": "North Dakota approves 200 MW Harmony battery",
-      "url": "https://kiowacountypress.net/content/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-data-center",
-      "source": "North Dakota Monitor via Kiowa County Press",
-      "date": "2026-12-20",
-      "summary": "The four-hour battery will sit next to a 200 MW solar farm already under construction."
     }
   ]
 }
