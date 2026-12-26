@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "title": "Sungrow plans a 171.5 MW battery hub in Valencia after environmental clearance",
+      "url": "https://www.levante-emv.com/economia/2026/12/26/china-sungrow-invierte-c-valenciana-baterias-para-energia-renovable-137823821.html",
+      "source": "Levante-EMV",
+      "date": "2026-12-26",
+      "summary": "Sungrow Renewables is putting €150 million into three plants at la Vall d'Uixó totalling 726.4 MWh, which the regional paper calls Spain's largest battery park."
+    },
+    {
+      "title": "Philippines turns to batteries to head off 2027 supply shortfalls",
+      "url": "https://www.gmanetwork.com/news/money/economy/1013797/erc-eyes-battery-storage-to-avert-power-shortages-in-2027/story/",
+      "source": "GMA News",
+      "date": "2026-12-26",
+      "summary": "The Energy Regulatory Commission wants storage ready for the dry season, and the grid operator has already contracted batteries for ancillary services in early 2027."
+    },
+    {
+      "title": "India funds batteries at distribution transformers as rooftop solar booms",
+      "url": "https://sustainability.economictimes.indiatimes.com/news/green-energy/centre-turns-to-battery-storage-as-rooftop-solar-surges/137053552",
+      "source": "ETSustainability",
+      "date": "2026-12-26",
+      "summary": "MNRE's pilot offers discoms up to 60% of project cost, capped at ₹2 crore each, as PM Surya Ghar reaches its 10 million household target."
+    },
+    {
+      "title": "China's 800 MWh Zhengjiao battery enters commercial operation",
+      "url": "https://solarbytes.info/battery-and-energy-storage-system/zhengjiao-200-mw-800-mwh-grid-battery-jinchang-china-commercial-operation-12951045",
+      "source": "Solarbytes",
+      "date": "2026-12-26",
+      "summary": "The 200 MW / 800 MWh station in Jinchang took under ten months to build, at a reported cost of CNY 780 million, and came with its own 330 kV substation."
+    },
+    {
+      "title": "Irish state venture plans an iron-based long-duration battery in Donegal",
+      "url": "https://www.ireland-live.ie/north-west/donegal-live/one-hundred-acre-battery-storage-plant-planned-for-east-donegal-9525364",
+      "source": "Ireland Live",
+      "date": "2026-12-26",
+      "summary": "FuturEnergy Ireland, owned by ESB and Coillte, wants almost 1,500 containerised units on 20 hectares near Drumkeen, using iron rather than lithium chemistry."
+    },
+    {
+      "title": "Battery pack prices rose again in 2026, and US systems now cost more than Europe's",
+      "url": "https://oenergetice.cz/en/energy-storage/battery-prices-rose-for-only-the-second-time-on-record-this-year-for-the-first-time-they-were-higher-in-america-than-in-europe",
+      "source": "oEnergetice",
+      "date": "2026-12-26",
+      "summary": "BloombergNEF's annual survey puts packs up 5% at $117/kWh, only the second yearly rise since 2010, with stationary rack prices up 23% and North America outpacing Europe."
+    },
     {
       "title": "Italy's battery tolling market stirs as three deals top 500 MW in a day",
       "url": "https://en.ilsole24ore.com/art/erg-edison-and-sonnedix-batteries-operations-totalling-over-500-megawatts-a-day-AJ2JctvC",
@@ -168,48 +210,6 @@
       "source": "ESS News",
       "date": "2026-12-22",
       "summary": "Clean Horizon found that higher payments for grid balancing offset a drop in day-ahead trading opportunities."
-    },
-    {
-      "title": "Can India grow battery storage while cutting its reliance on imports?",
-      "url": "https://renewablewatch.in/expert-take/storage-imperatives-can-india-scale-up-battery-storage-while-reducing-its-reliance-on-imports-12936715",
-      "source": "Renewable Watch",
-      "date": "2026-12-22",
-      "summary": "An analysis of India’s storage targets and its push to make more batteries at home."
-    },
-    {
-      "title": "Why battery storage investors are buying and selling larger portfolios",
-      "url": "https://www.troutman.com/insights/power-plays-betting-big-in-the-new-era-of-battery-storage-ma/",
-      "source": "Troutman Pepper Locke",
-      "date": "2026-12-22",
-      "summary": "A panel looks at how developers seeking scale and investors looking to free up capital are driving deals."
-    },
-    {
-      "title": "What Türkiye gained by tying grid access to batteries",
-      "url": "https://www.energy-storage.news/turkiye-made-energy-storage-the-price-of-grid-access-heres-what-four-years-of-data-since-shows/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-21",
-      "summary": "An analysis of licensing data finds 35 GW proposed and only 0.4 GW listed as operating."
-    },
-    {
-      "title": "Dominican Republic opens its first large battery on the main grid",
-      "url": "https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-21",
-      "summary": "The first 47 MW phase of the 138 MW storage project is now in commercial operation."
-    },
-    {
-      "title": "Great Britain pauses grid connection offers for dates after 2030",
-      "url": "https://www.ess-news.com/2026/12/21/uk-government-pauses-grid-connection-offers-beyond-2030/",
-      "source": "ESS News",
-      "date": "2026-12-21",
-      "summary": "Ministers ordered a reset after finding more projects in the queue than the country plans to build."
-    },
-    {
-      "title": "LEAG and HyperStrong plan a 1.6 GWh battery at Mehrum",
-      "url": "https://www.energy-storage.news/leag-and-hyperstrong-partner-for-second-1-6gwh-bess-in-germany/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-21",
-      "summary": "The 400 MW four-hour battery is planned for a former coal power site in Germany."
     }
   ]
 }
