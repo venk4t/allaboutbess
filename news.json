@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "title": "Rajasthan utility aims to bring 1,000 MWh of batteries online by April",
+      "url": "https://timesofindia.indiatimes.com/city/jaipur/utpadan-nigam-to-start-1000-mwh-battery-storage-plants-by-april/articleshow/137089304.cms",
+      "source": "The Times of India",
+      "date": "2026-12-28",
+      "summary": "Rajasthan Vidyut Utpadan Nigam expects about 1,000 MWh in service by April, part of the 6,000 MWh the state was allocated under the federal VGF scheme."
+    },
+    {
+      "title": "Arbin Energy starts building a 5 GWh-a-year battery factory in Vietnam",
+      "url": "https://vietnamnews.vn/economy/1807390/first-battery-energy-storage-project-to-build-in-da-nang.html",
+      "source": "Vietnam News",
+      "date": "2026-12-27",
+      "summary": "The $117 million plant in Da Nang's hi-tech park is designed for 5 GWh of annual BESS output and is expected to create about 1,700 jobs."
+    },
     {
       "title": "Sungrow plans a 171.5 MW battery hub in Valencia after environmental clearance",
       "url": "https://www.levante-emv.com/economia/2026/12/26/china-sungrow-invierte-c-valenciana-baterias-para-energia-renovable-137823821.html",
@@ -44,13 +58,6 @@
       "summary": "BloombergNEF's annual survey puts packs up 5% at $117/kWh, only the second yearly rise since 2010, with stationary rack prices up 23% and North America outpacing Europe."
     },
     {
-      "title": "Italy's battery tolling market stirs as three deals top 500 MW in a day",
-      "url": "https://en.ilsole24ore.com/art/erg-edison-and-sonnedix-batteries-operations-totalling-over-500-megawatts-a-day-AJ2JctvC",
-      "source": "Il Sole 24 Ore",
-      "date": "2026-12-24",
-      "summary": "ERG signed ten-year BKW tolling for 162 MW, Edison took 100 MW from Zelestra for 15 years and Sonnedix bought a 250 MW project, days after Terna's auction."
-    },
-    {
       "title": "Tokyo Gas signs 20-year offtake for a 202 MWh battery in Miyazaki",
       "url": "https://renewablesnow.com/news/hexa-agrees-49-mw-energy-storage-offtake-with-tokyo-gas-in-miyazaki-1307425/",
       "source": "Renewables Now",
@@ -65,18 +72,25 @@
       "summary": "One award came through India's first contract-for-difference tender, with 150 MW supplied from batteries for two hours, lifting ENGIE's 2026 Indian contracting to 600 MW."
     },
     {
-      "title": "UK approves 391 MW Lincolnshire solar plant with a 480 MWh battery",
-      "url": "https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire/",
-      "source": "pv magazine",
-      "date": "2026-12-24",
-      "summary": "Fosse Green, a Windel Energy and Recurrent Energy joint venture, won a development consent order through the UK's national infrastructure process."
-    },
-    {
       "title": "Western Australia picks AVL for a 50 MW / 500 MWh vanadium battery",
       "url": "https://ldes.cc/article/avl-kalgoorlie-50mw-500mwh-vanadium-flow-battery-preferred-proponent",
       "source": "LDES Hub",
       "date": "2026-12-25",
       "summary": "The Kalgoorlie project would run about ten hours and would be Australia's largest vanadium flow battery, but AVL is only preferred proponent for talks on up to A$150 million."
+    },
+    {
+      "title": "Italy's battery tolling market stirs as three deals top 500 MW in a day",
+      "url": "https://en.ilsole24ore.com/art/erg-edison-and-sonnedix-batteries-operations-totalling-over-500-megawatts-a-day-AJ2JctvC",
+      "source": "Il Sole 24 Ore",
+      "date": "2026-12-24",
+      "summary": "ERG signed ten-year BKW tolling for 162 MW, Edison took 100 MW from Zelestra for 15 years and Sonnedix bought a 250 MW project, days after Terna's auction."
+    },
+    {
+      "title": "UK approves 391 MW Lincolnshire solar plant with a 480 MWh battery",
+      "url": "https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire/",
+      "source": "pv magazine",
+      "date": "2026-12-24",
+      "summary": "Fosse Green, a Windel Energy and Recurrent Energy joint venture, won a development consent order through the UK's national infrastructure process."
     },
     {
       "title": "India's commissioned battery storage reaches 21 GWh in 2026",
@@ -126,6 +140,13 @@
       "source": "Utility Dive",
       "date": "2026-12-24",
       "summary": "The draft rule would let the Energy Department review and potentially block foreign-made equipment on the bulk power system, without naming banned categories."
+    },
+    {
+      "title": "Italy's second storage auction clears 16 GWh at €11,382/MWh-year",
+      "url": "https://renewablewatch.in/news/italy-awards-16-gwh-energy-storage-projects-12943287",
+      "source": "Renewable Watch",
+      "date": "2026-12-24",
+      "summary": "Terna awarded 2029 delivery across the south and the islands, drawing 43 GWh of bids from a 67 GWh pool that pre-qualified."
     },
     {
       "title": "Italy awards batteries 12 GW of nameplate capacity in 2028 auction",
@@ -189,27 +210,6 @@
       "source": "ESS News",
       "date": "2026-12-22",
       "summary": "At a German site, a rack with unevenly charged cells reduced usable energy even though the cells were intact."
-    },
-    {
-      "title": "China proposes new rules for stalled storage projects",
-      "url": "https://www.ess-news.com/2026/12/22/china-targets-stalled-energy-storage-projects-in-new-draft-rules/",
-      "source": "ESS News",
-      "date": "2026-12-22",
-      "summary": "Under the draft, developers could lose grid connection assessments if they fail to explain delays."
-    },
-    {
-      "title": "Texas regulator clears cost recovery for six Xcel battery contracts",
-      "url": "https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-22",
-      "summary": "The decision covers 570 MW of batteries across Texas, Oklahoma and New Mexico."
-    },
-    {
-      "title": "Spain’s battery revenue index rose 3.5% in November",
-      "url": "https://www.ess-news.com/2026/12/22/spanish-bess-revenues-rise-3-5-to-e474000-mw-year/",
-      "source": "ESS News",
-      "date": "2026-12-22",
-      "summary": "Clean Horizon found that higher payments for grid balancing offset a drop in day-ahead trading opportunities."
     }
   ]
 }
