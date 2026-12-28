@@ -3,6 +3,34 @@
     "image": null,
     "date": null
   },
+  "https://dewa.gov.ae/en/about-us/media-publications/latest-news/2026/12/dewa-strengthens-its-global-leadership": {
+    "image": "https://dewa.gov.ae/-/media/news/28december2026C.ashx",
+    "date": null
+  },
+  "https://en.bizportal.co.il/capitalmarket/news/article/20055489": {
+    "image": null,
+    "date": null
+  },
+  "https://www.pv-magazine.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh/": {
+    "image": "https://www.pv-magazine.com/wp-content/uploads/2026/09/ACME-Solar.png",
+    "date": "2026-12-28"
+  },
+  "https://www.pveurope.eu/solar-storage/solarpower-europe-maps-route-200-gw-storage": {
+    "image": "https://www.pveurope.eu/sites/default/files/styles/discover/public/aurora/2026/11/578782.png?itok=MGKHa914",
+    "date": "2026-12-28"
+  },
+  "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage/": {
+    "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Chemical-Cluster-in-Tianjin-China.jpg",
+    "date": "2026-12-28"
+  },
+  "https://tribune.net.ph/2026/12/28/citicore-to-pair-all-solar-plants-with-battery-storage-as-doe-pushes-grid-flexibility": {
+    "image": "https://images.assettype.com/tribune/2026-08-25/kt3x3ze8/crec.png?w=1200&amp;auto=format&amp;q=70&amp;rect=0%2C1%2C1676%2C943&amp;h=675&amp;fit=crop",
+    "date": "2026-12-28"
+  },
+  "https://www.ess-news.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes/": {
+    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-07.46.55.jpg",
+    "date": "2026-12-28"
+  },
   "https://vietnamnews.vn/economy/1807390/first-battery-energy-storage-project-to-build-in-da-nang.html": {
     "image": null,
     "date": null
@@ -68,7 +96,7 @@
     "date": null
   },
   "https://www.koreatimes.co.kr/business/tech-science/20261224/battery-makers-ramp-up-us-ess-push-as-ai-power-demand-surges": {
-    "image": "https://newsimg.koreatimes.co.kr/2026/12/24/b0e8657e-d1b1-4724-9747-c430c268c6de.jpg",
+    "image": "https://www.koreatimes.co.kr/images/logo_1200x630.png",
     "date": "2026-12-24"
   },
   "https://energiafutura.cl/en/news/grenergy-files-carrizalillo-189-mwp-solar-and-900-mwh-battery-project-in-vallenar-for-us-227-million": {
@@ -90,33 +118,5 @@
   "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/": {
     "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/03040-03_Bundesnetzagentur.jpg",
     "date": "2026-12-23"
-  },
-  "https://www.eib.org/en/press/all/2026-537-eib-supports-with-c-eur150-million-construction-of-large-scale-energy-storage-by-poland-s-largest-utility-pge": {
-    "image": "https://www.eib.org/photos/rs/6b2a450ed20aac57d8102d90/largeprvw/image.jpg",
-    "date": "2026-12-23"
-  },
-  "https://www.ess-news.com/2026/12/23/edp-secures-grid-connection-for-450-mw-1-8-gwh-bess-in-australia/": {
-    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/edp-solar-sheep-scaled-1-2048x1367-1.jpeg",
-    "date": "2026-12-23"
-  },
-  "https://ieefa.org/resources/economics-indias-standalone-battery-storage-projects": {
-    "image": null,
-    "date": "2026-12-23"
-  },
-  "https://www.ess-news.com/2026/12/23/spain-defines-firm-capacity-rules-for-batteries-in-new-capacity-market/": {
-    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/7cc6a2c6a90d4478a84e1b3b6ab70259-1024x576-1.jpg",
-    "date": "2026-12-23"
-  },
-  "https://www.ess-news.com/2026/12/23/bnefs-jenny-chase-on-bess-prices-to-fall-build-out-forecasts-match-problems-of-solars-early-days/": {
-    "image": "https://www.ess-news.com/wp-content/uploads/2026/05/bloombergnef-1h-2026-ess.jpg",
-    "date": "2026-12-23"
-  },
-  "https://reneweconomy.com.au/more-battery-discharge-records-set-in-evening-peak-as-yet-another-heatwave-sweeps-across-main-grid/": {
-    "image": "https://reneweconomy.com.au/wp-content/uploads/2026/12/sun-view1.jpg",
-    "date": "2026-12-22"
-  },
-  "https://www.ess-news.com/2026/12/22/what-15-months-of-utility-scale-battery-storage-operational-data-reveal/": {
-    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/tauber-energy-Waltershausen_Batteriespeicher.jpg",
-    "date": "2026-12-22"
   }
 }

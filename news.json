@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
     {
       "title": "Rajasthan utility aims to bring 1,000 MWh of batteries online by April",
@@ -7,6 +7,55 @@
       "source": "The Times of India",
       "date": "2026-12-28",
       "summary": "Rajasthan Vidyut Utpadan Nigam expects about 1,000 MWh in service by April, part of the 6,000 MWh the state was allocated under the federal VGF scheme."
+    },
+    {
+      "title": "Dubai's next solar phase pairs 3,200 MW of PV with a 9,600 MWh battery",
+      "url": "https://dewa.gov.ae/en/about-us/media-publications/latest-news/2026/12/dewa-strengthens-its-global-leadership",
+      "source": "DEWA",
+      "date": "2026-12-28",
+      "summary": "DEWA has picked a preferred bidder for the seventh phase of its solar park: 3,200 MW of PV with a 1,600 MW battery offering six hours of storage, or 9,600 MWh."
+    },
+    {
+      "title": "OPC signs storage EPC worth up to $361m for Israel's Ramat Beka solar site",
+      "url": "https://en.bizportal.co.il/capitalmarket/news/article/20055489",
+      "source": "Bizportal",
+      "date": "2026-12-28",
+      "summary": "Electra will design, build and then maintain up to 4,200 MWh of storage next to 600 MW of solar, with construction expected in the first half of 2027 and financing still open."
+    },
+    {
+      "title": "India awards 1.2 GW of storage-backed peak power at about $0.07/kWh",
+      "url": "https://www.pv-magazine.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh/",
+      "source": "pv magazine",
+      "date": "2026-12-28",
+      "summary": "SECI's FDRE-X tender awarded 1,200 MW of assured peak supply backed by four hours of storage at ₹6.12 to ₹6.15/kWh, a touch above August's round."
+    },
+    {
+      "title": "SolarPower Europe lays out what 200 GW of storage by 2030 would take",
+      "url": "https://www.pveurope.eu/solar-storage/solarpower-europe-maps-route-200-gw-storage",
+      "source": "pv Europe",
+      "date": "2026-12-28",
+      "summary": "Its new paper says Europe must more than double its storage fleet in five years, and calls for market-rule, grid-charge and supply-chain fixes, noting 92% of cells still come from abroad."
+    },
+    {
+      "title": "Tianjin approves 720 MW offshore solar with 800 MWh of batteries",
+      "url": "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage/",
+      "source": "pv magazine",
+      "date": "2026-12-28",
+      "summary": "The array will feed a chemical complex through a dedicated line and cover more than a third of its power demand, with construction due to start in 2027."
+    },
+    {
+      "title": "Citicore to add batteries to all its Philippine solar plants",
+      "url": "https://tribune.net.ph/2026/12/28/citicore-to-pair-all-solar-plants-with-battery-storage-as-doe-pushes-grid-flexibility",
+      "source": "Daily Tribune",
+      "date": "2026-12-28",
+      "summary": "The developer plans storage at every solar site it builds, with 240 MWh at Tuy in Batangas reaching mechanical completion on top of 320 MWh already running."
+    },
+    {
+      "title": "Sumitomo offers Japanese homes solar and storage with no upfront cost",
+      "url": "https://www.ess-news.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes/",
+      "source": "ESS News",
+      "date": "2026-12-28",
+      "summary": "SC Smart Energy will own the panels, battery and home energy system and charge households per kilowatt-hour, ahead of Japan's battery requirement for new detached homes in April 2027."
     },
     {
       "title": "Arbin Energy starts building a 5 GWh-a-year battery factory in Vietnam",
@@ -161,55 +210,6 @@
       "source": "pv magazine",
       "date": "2026-12-23",
       "summary": "Projects must reach a final investment decision by December 31 to qualify for transitional protection."
-    },
-    {
-      "title": "European Investment Bank backs two Polish batteries with about €150 million",
-      "url": "https://www.eib.org/en/press/all/2026-537-eib-supports-with-c-eur150-million-construction-of-large-scale-energy-storage-by-poland-s-largest-utility-pge",
-      "source": "European Investment Bank",
-      "date": "2026-12-23",
-      "summary": "The loan supports PGE’s storage projects in Żarnowiec and Gryfino."
-    },
-    {
-      "title": "EDP clears grid connection hurdle for 1.8 GWh Australian battery",
-      "url": "https://www.ess-news.com/2026/12/23/edp-secures-grid-connection-for-450-mw-1-8-gwh-bess-in-australia/",
-      "source": "ESS News",
-      "date": "2026-12-23",
-      "summary": "The Merino solar and battery project in New South Wales still needs state planning approval."
-    },
-    {
-      "title": "IEEFA finds 16 of 20 Indian battery bids fell below its break-even estimate",
-      "url": "https://ieefa.org/resources/economics-indias-standalone-battery-storage-projects",
-      "source": "IEEFA",
-      "date": "2026-12-23",
-      "summary": "The study looks at standalone projects awarded in 2024 and 2025."
-    },
-    {
-      "title": "Spain sets out how batteries can qualify for capacity payments",
-      "url": "https://www.ess-news.com/2026/12/23/spain-defines-firm-capacity-rules-for-batteries-in-new-capacity-market/",
-      "source": "ESS News",
-      "date": "2026-12-23",
-      "summary": "The rules account for both power output and how long a battery can sustain it."
-    },
-    {
-      "title": "What the early solar boom can teach us about battery forecasts",
-      "url": "https://www.ess-news.com/2026/12/23/bnefs-jenny-chase-on-bess-prices-to-fall-build-out-forecasts-match-problems-of-solars-early-days/",
-      "source": "ESS News",
-      "date": "2026-12-23",
-      "summary": "BloombergNEF analyst Jenny Chase discusses falling costs and why forecasts can miss the pace of growth."
-    },
-    {
-      "title": "Australian grid batteries hit 5.5 GW during a heatwave",
-      "url": "https://reneweconomy.com.au/more-battery-discharge-records-set-in-evening-peak-as-yet-another-heatwave-sweeps-across-main-grid/",
-      "source": "RenewEconomy",
-      "date": "2026-12-22",
-      "summary": "Large batteries set a discharge record on Australia’s National Electricity Market during the evening peak."
-    },
-    {
-      "title": "What one weak rack taught operators at a 22 MWh battery site",
-      "url": "https://www.ess-news.com/2026/12/22/what-15-months-of-utility-scale-battery-storage-operational-data-reveal/",
-      "source": "ESS News",
-      "date": "2026-12-22",
-      "summary": "At a German site, a rack with unevenly charged cells reduced usable energy even though the cells were intact."
     }
   ]
 }
