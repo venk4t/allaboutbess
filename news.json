@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "title": "Spain's first transmission-grid battery nears service in Menorca",
+      "url": "https://www.ess-news.com/2026/12/29/spains-first-transmission-grid-battery-system-completes-construction/",
+      "source": "ESS News",
+      "date": "2026-12-29",
+      "summary": "Red Eléctrica has finished building the 50 MW / 37.5 MWh Es Mercadal system, the first storage asset fully integrated into Spain's transmission grid, with service due in spring 2027."
+    },
+    {
+      "title": "French developer NW raises €225m for 460 MW of distributed batteries",
+      "url": "https://www.ess-news.com/2026/12/29/french-battery-developer-secures-e225-million-for-460-mw-rollout/",
+      "source": "ESS News",
+      "date": "2026-12-29",
+      "summary": "Crédit Agricole and BPCE are financing 400 JBox units split between France and Finland, about 460 MW and 1.1 GWh, to be installed by June 2027."
+    },
+    {
+      "title": "PPC to buy out Metlen's half of 2 GWh of Balkan batteries",
+      "url": "https://www.ess-news.com/2026/12/29/ppc-to-acquire-2-gwh-of-metlen-batteries-in-southeastern-europe/",
+      "source": "ESS News",
+      "date": "2026-12-29",
+      "summary": "The Greek utility will take full ownership of about 1,000 MW / 2,000 MWh under construction in Romania, Bulgaria and Italy in the first half of 2027, with Metlen staying on as builder."
+    },
+    {
+      "title": "Qualitas buys a 1.34 GWh Chilean solar-plus-storage project from FRV",
+      "url": "https://www.ess-news.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile/",
+      "source": "ESS News",
+      "date": "2026-12-29",
+      "summary": "The Tarapacá project pairs 168 MWp of solar with a 336 MW / 1,344 MWh battery in northern Chile, is already under construction and is due to run in 2027."
+    },
+    {
+      "title": "Hengtong connects a 1 GW / 2 GWh shared battery in Ningxia",
+      "url": "https://taiyangnews.info/storage/hengtong-connects-1-gw-2-gwh-bess-yanchi-project-china",
+      "source": "TaiyangNews",
+      "date": "2026-12-29",
+      "summary": "The Yanchi station is built from 587 Ah cells in 6.25 MWh containers with centralised inverters, and its core equipment came from the group's own storage unit."
+    },
+    {
+      "title": "Bangladesh tenders its largest solar plant with eight hours of storage",
+      "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/",
+      "source": "pv magazine",
+      "date": "2026-12-29",
+      "summary": "The power board wants an EPC contractor for 442 MW at Rampal, a $200 million project on former coal land, with bids due by 16 February 2027."
+    },
+    {
+      "title": "India's battery PLI has paid out nothing so far",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/no-sops-disbursed-under-battery-pli-scheme-till-now-centre/articleshow/137137988.cms",
+      "source": "The Economic Times",
+      "date": "2026-12-29",
+      "summary": "Ola has commissioned 1.4 GWh of its 20 GWh allocation while Reliance and ACC have commissioned none, the government told parliament, against ₹5,491 crore of reported investment."
+    },
     {
       "title": "Rajasthan utility aims to bring 1,000 MWh of batteries online by April",
       "url": "https://timesofindia.indiatimes.com/city/jaipur/utpadan-nigam-to-start-1000-mwh-battery-storage-plants-by-april/articleshow/137089304.cms",
@@ -161,55 +210,6 @@
       "source": "Energy-Storage.news",
       "date": "2026-12-24",
       "summary": "Hithium agreed 495 MWh across six Thai sites with GULF, its first large project there, while Rept Battero signed a 1 GWh sales agreement with Japan's Hanwa."
-    },
-    {
-      "title": "YESS Power signs 140 MW / 280 MWh battery contract in Romania",
-      "url": "https://www.energy-storage.news/industry-updates/cubenergy-to-supply-technology-for-yess-power-project-in-romania/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-24",
-      "summary": "The standalone project near Calafat is due online in June 2027, with Cubenergy supplying the technology for developer ASLAN Energy."
-    },
-    {
-      "title": "Korean battery makers push deeper into US storage as AI demand surges",
-      "url": "https://www.koreatimes.co.kr/business/tech-science/20261224/battery-makers-ramp-up-us-ess-push-as-ai-power-demand-surges",
-      "source": "The Korea Times",
-      "date": "2026-12-24",
-      "summary": "Samsung SDI has passed 120 GWh of ESS orders this year, including a 16 GWh deal with Jupiter Power, while LG Energy Solution and SK On chase their own targets."
-    },
-    {
-      "title": "Grenergy files 900 MWh Chilean battery alongside 189 MWp of solar",
-      "url": "https://energiafutura.cl/en/news/grenergy-files-carrizalillo-189-mwp-solar-and-900-mwh-battery-project-in-vallenar-for-us-227-million",
-      "source": "Energia Futura",
-      "date": "2026-12-24",
-      "summary": "The $227 million Carrizalillo project in Atacama pairs a 150 MW, six-hour lithium-ion system with solar and has entered Chile's environmental review."
-    },
-    {
-      "title": "DOE proposes case-by-case review of foreign grid equipment",
-      "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
-      "source": "Utility Dive",
-      "date": "2026-12-24",
-      "summary": "The draft rule would let the Energy Department review and potentially block foreign-made equipment on the bulk power system, without naming banned categories."
-    },
-    {
-      "title": "Italy's second storage auction clears 16 GWh at €11,382/MWh-year",
-      "url": "https://renewablewatch.in/news/italy-awards-16-gwh-energy-storage-projects-12943287",
-      "source": "Renewable Watch",
-      "date": "2026-12-24",
-      "summary": "Terna awarded 2029 delivery across the south and the islands, drawing 43 GWh of bids from a 67 GWh pool that pre-qualified."
-    },
-    {
-      "title": "Italy awards batteries 12 GW of nameplate capacity in 2028 auction",
-      "url": "https://www.ess-news.com/2026/12/23/italy-awards-12-gw-of-battery-storage-in-record-2028-capacity-market-auction/",
-      "source": "ESS News",
-      "date": "2026-12-23",
-      "summary": "Batteries won 4.5 GW of capacity credit after Terna adjusted for their expected availability."
-    },
-    {
-      "title": "Germany keeps year-end deadline for battery grid fee protection",
-      "url": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/",
-      "source": "pv magazine",
-      "date": "2026-12-23",
-      "summary": "Projects must reach a final investment decision by December 31 to qualify for transitional protection."
     }
   ]
 }
