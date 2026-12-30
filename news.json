@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "title": "US extends the comment window on its battery tariff investigation",
+      "url": "https://pv-magazine-usa.com/2026/12/30/latest-u-s-commerce-department-extends-tariff-probe-into-bess/",
+      "source": "pv magazine USA",
+      "date": "2026-12-30",
+      "summary": "Commerce's Section 232 investigation into imported batteries and derivatives now takes written comments until 15 January 2027, pushed back from the original 6 January deadline."
+    },
+    {
+      "title": "Chile approves a 3.8 GWh battery alongside CIP's solar and wind complex",
+      "url": "https://www.ess-news.com/2026/12/30/chile-approves-3-83-gwh-battery-storage-project-paired-with-wind-and-solar/",
+      "source": "ESS News",
+      "date": "2026-12-30",
+      "summary": "Antofagasta's environmental commission unanimously approved Llanura Solar: 1,151 MW of solar and wind with a 3,831 MWh battery of up to five hours, aiming for April 2031."
+    },
+    {
+      "title": "Eni's battery venture wins €385m of Italian support for a Brindisi plant",
+      "url": "https://live.euronext.com/en/financial-news/eni-jv-secures-eur385-million-state-incentives-italy-battery-plant",
+      "source": "Reuters",
+      "date": "2026-12-30",
+      "summary": "Eni Storage Systems secured €285.7 million in grants and €99.3 million in soft loans from Invitalia for an 8 GWh cell, module and BESS plant in a project worth €812 million."
+    },
+    {
+      "title": "Zelestra and Axpo sign three Spanish hybrid deals with 1 GWh of storage",
+      "url": "https://www.ess-news.com/2026/12/30/zelestra-and-axpo-sign-three-spanish-hybrid-deals-with-1-gwh-of-storage/",
+      "source": "ESS News",
+      "date": "2026-12-30",
+      "summary": "The agreements cover 291 MW of solar and about 1 GWh of batteries, including a 1,200 MWh addition to an operating plant, with all three due online in the first quarter of 2029."
+    },
+    {
+      "title": "Greece's 4.7 GW battery tender starts awarding grid space in January",
+      "url": "https://www.powergame.gr/en/economy/17719/battery-storage-4-7-gw-tender-launches-in-january-first-investments-unlocked/",
+      "source": "Powergame",
+      "date": "2026-12-30",
+      "summary": "The energy ministry's call covers 4.7 GW of standalone storage, with the distribution operator issuing first connection terms in January and large projects moving to the transmission operator."
+    },
+    {
+      "title": "Tunisia's STEG orders 214 MW of batteries for next summer",
+      "url": "https://www.ecofinagency.com/news-industry/3012-62175-tunisias-steg-plans-214-mw-of-battery-storage-capacity-by-july-2027",
+      "source": "Ecofin Agency",
+      "date": "2026-12-30",
+      "summary": "Two contracts worth $61.1 million cover 214 MW / 421 MWh across seven sites, due in service by July 2027 as the utility warns of summer capacity shortfalls."
+    },
+    {
+      "title": "Battery fire risk is best designed out, not managed, says EnerVenue chief",
+      "url": "https://www.rechargenews.com/opinion/what-the-energy-storage-sector-must-learn-from-watershed-battery-fire/2-1-2081757",
+      "source": "Recharge",
+      "date": "2026-12-30",
+      "summary": "Writing after Moss Landing and a run of storage fires, Henning Rath argues for chemistries that cannot catch fire rather than leaning on detection, protection and response."
+    },
     {
       "title": "Spain's first transmission-grid battery nears service in Menorca",
       "url": "https://www.ess-news.com/2026/12/29/spains-first-transmission-grid-battery-system-completes-construction/",
@@ -161,55 +210,6 @@
       "source": "Renewables Now",
       "date": "2026-12-25",
       "summary": "Hexa Energy Services will develop and own the 49.1 MW / 202.1 MWh project and Tokyo Gas will run it, with commercial operation targeted for fiscal 2030."
-    },
-    {
-      "title": "ENGIE wins 300 MW of battery-backed peak power in India",
-      "url": "https://energy.economictimes.indiatimes.com/news/renewable/engie-bags-300-mw-battery-backed-renewable-energy-projects-in-india/137034008",
-      "source": "ETEnergyworld",
-      "date": "2026-12-25",
-      "summary": "One award came through India's first contract-for-difference tender, with 150 MW supplied from batteries for two hours, lifting ENGIE's 2026 Indian contracting to 600 MW."
-    },
-    {
-      "title": "Western Australia picks AVL for a 50 MW / 500 MWh vanadium battery",
-      "url": "https://ldes.cc/article/avl-kalgoorlie-50mw-500mwh-vanadium-flow-battery-preferred-proponent",
-      "source": "LDES Hub",
-      "date": "2026-12-25",
-      "summary": "The Kalgoorlie project would run about ten hours and would be Australia's largest vanadium flow battery, but AVL is only preferred proponent for talks on up to A$150 million."
-    },
-    {
-      "title": "Italy's battery tolling market stirs as three deals top 500 MW in a day",
-      "url": "https://en.ilsole24ore.com/art/erg-edison-and-sonnedix-batteries-operations-totalling-over-500-megawatts-a-day-AJ2JctvC",
-      "source": "Il Sole 24 Ore",
-      "date": "2026-12-24",
-      "summary": "ERG signed ten-year BKW tolling for 162 MW, Edison took 100 MW from Zelestra for 15 years and Sonnedix bought a 250 MW project, days after Terna's auction."
-    },
-    {
-      "title": "UK approves 391 MW Lincolnshire solar plant with a 480 MWh battery",
-      "url": "https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire/",
-      "source": "pv magazine",
-      "date": "2026-12-24",
-      "summary": "Fosse Green, a Windel Energy and Recurrent Energy joint venture, won a development consent order through the UK's national infrastructure process."
-    },
-    {
-      "title": "India's commissioned battery storage reaches 21 GWh in 2026",
-      "url": "https://www.pv-magazine-india.com/2026/12/24/india-commissioned-bess-capacity-2026/",
-      "source": "pv magazine India",
-      "date": "2026-12-24",
-      "summary": "Cumulative capacity is 21 GWh, from 0.8 GWh a year ago, with 20.2 GWh added in 2026, IESA says."
-    },
-    {
-      "title": "Statkraft approves its largest solar-plus-battery project worldwide, in Chile",
-      "url": "https://blog.investchile.gob.cl/en/https/blog.investchile.gob.cl/en/statkraft-approves-investment",
-      "source": "InvestChile",
-      "date": "2026-12-24",
-      "summary": "The Pauna project in Antofagasta pairs 116 MWac of solar with a 400 MW battery providing four hours of storage."
-    },
-    {
-      "title": "Hithium and Rept Battero sign BESS deals in Thailand and Japan",
-      "url": "https://www.energy-storage.news/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan/",
-      "source": "Energy-Storage.news",
-      "date": "2026-12-24",
-      "summary": "Hithium agreed 495 MWh across six Thai sites with GULF, its first large project there, while Rept Battero signed a 1 GWh sales agreement with Japan's Hanwa."
     }
   ]
 }
