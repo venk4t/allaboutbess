@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "title": "India ties battery storage subsidies to 40% local content",
+      "url": "https://www.financialexpress.com/business/industry/40-local-content-must-for-battery-storage-aid/4423361/",
+      "source": "The Financial Express",
+      "date": "2026-12-31",
+      "summary": "Draft guidelines link ₹4,500 crore of BESS support to 40% domestic content by cost while still allowing imported cells, inside a ₹14,500 crore VGF scheme for 92 GWh."
+    },
+    {
+      "title": "SECI awards 800 MW of standalone batteries at ₹7.66/kWh",
+      "url": "https://www.energetica-india.net/news/acme-solar-juniper-resolven-renew-win-secis-800-mw-3200-mwh-bess-auction",
+      "source": "Energetica India",
+      "date": "2026-12-31",
+      "summary": "Juniper took 225 MW, ACME 370 MW, ReNew 105 MW and Resolven 100 MW at the same lowest tariff in SECI's ISTS-connected standalone auction for 3,200 MWh."
+    },
+    {
+      "title": "NTPC Green tenders 25 GWh of batteries across five regions",
+      "url": "https://www.saurenergy.com/solar-energy-news/ntpc-green-energy-floats-2524-gwh-bess-epc-tender-across-five-regions-12970000",
+      "source": "Saur Energy",
+      "date": "2026-12-31",
+      "summary": "The Tranche II EPC tender covers 6,310 MW / 25,240 MWh split into five blocks across six states, with bids due on 18 January 2027."
+    },
+    {
+      "title": "Maryland opens a second 800 MW storage round",
+      "url": "https://globeseye.com/brief/maryland-opens-bidding-for-800-mw-of-grid-storage-now/",
+      "source": "Globe Eyes",
+      "date": "2026-12-31",
+      "summary": "The Public Service Commission issued its round two request on 30 December for transmission-connected projects of at least four hours, with decisions due by 1 October 2027."
+    },
+    {
+      "title": "Korea's 96 MW Goheung battery enters service",
+      "url": "https://global.newdaily.co.kr/en/article/2026/12/31/2026123150141.html",
+      "source": "NewDaily",
+      "date": "2026-12-31",
+      "summary": "BS Hanyang built the project with Korea Southern Power after winning the 2025 central contract tender, and it will operate for 15 years; a 96 MW Gwangyang system is next."
+    },
+    {
+      "title": "Iron-air's big year still lacks operating data",
+      "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-iron-air-storage-lands-a-1-gwh-european-deal/",
+      "source": "pv magazine",
+      "date": "2026-12-31",
+      "summary": "Agreements reached tens of gigawatt-hours in 2026, but none of Ofgem's 16 long-duration projects and none of Italy's 16 GWh of MACSE awards went to iron-air."
+    },
+    {
+      "title": "Cheaper home solar and batteries could cut US bills by $6.5 billion a year",
+      "url": "https://www.pv-magazine.com/2026/12/31/lower-cost-home-solar-and-batteries-could-cut-us-bills-by-6-5-billion-a-year/",
+      "source": "pv magazine",
+      "date": "2026-12-31",
+      "summary": "A Synapse study for Permit Power finds $1/W residential solar could add 42 GW of rooftop PV and 21 GW of home batteries across seven states by 2040."
+    },
     {
       "title": "US extends the comment window on its battery tariff investigation",
       "url": "https://pv-magazine-usa.com/2026/12/30/latest-u-s-commerce-department-extends-tariff-probe-into-bess/",
@@ -161,55 +210,6 @@
       "source": "Vietnam News",
       "date": "2026-12-27",
       "summary": "The $117 million plant in Da Nang's hi-tech park is designed for 5 GWh of annual BESS output and is expected to create about 1,700 jobs."
-    },
-    {
-      "title": "Sungrow plans a 171.5 MW battery hub in Valencia after environmental clearance",
-      "url": "https://www.levante-emv.com/economia/2026/12/26/china-sungrow-invierte-c-valenciana-baterias-para-energia-renovable-137823821.html",
-      "source": "Levante-EMV",
-      "date": "2026-12-26",
-      "summary": "Sungrow Renewables is putting €150 million into three plants at la Vall d'Uixó totalling 726.4 MWh, which the regional paper calls Spain's largest battery park."
-    },
-    {
-      "title": "Philippines turns to batteries to head off 2027 supply shortfalls",
-      "url": "https://www.gmanetwork.com/news/money/economy/1013797/erc-eyes-battery-storage-to-avert-power-shortages-in-2027/story/",
-      "source": "GMA News",
-      "date": "2026-12-26",
-      "summary": "The Energy Regulatory Commission wants storage ready for the dry season, and the grid operator has already contracted batteries for ancillary services in early 2027."
-    },
-    {
-      "title": "India funds batteries at distribution transformers as rooftop solar booms",
-      "url": "https://sustainability.economictimes.indiatimes.com/news/green-energy/centre-turns-to-battery-storage-as-rooftop-solar-surges/137053552",
-      "source": "ETSustainability",
-      "date": "2026-12-26",
-      "summary": "MNRE's pilot offers discoms up to 60% of project cost, capped at ₹2 crore each, as PM Surya Ghar reaches its 10 million household target."
-    },
-    {
-      "title": "China's 800 MWh Zhengjiao battery enters commercial operation",
-      "url": "https://solarbytes.info/battery-and-energy-storage-system/zhengjiao-200-mw-800-mwh-grid-battery-jinchang-china-commercial-operation-12951045",
-      "source": "Solarbytes",
-      "date": "2026-12-26",
-      "summary": "The 200 MW / 800 MWh station in Jinchang took under ten months to build, at a reported cost of CNY 780 million, and came with its own 330 kV substation."
-    },
-    {
-      "title": "Irish state venture plans an iron-based long-duration battery in Donegal",
-      "url": "https://www.ireland-live.ie/north-west/donegal-live/one-hundred-acre-battery-storage-plant-planned-for-east-donegal-9525364",
-      "source": "Ireland Live",
-      "date": "2026-12-26",
-      "summary": "FuturEnergy Ireland, owned by ESB and Coillte, wants almost 1,500 containerised units on 20 hectares near Drumkeen, using iron rather than lithium chemistry."
-    },
-    {
-      "title": "Battery pack prices rose again in 2026, and US systems now cost more than Europe's",
-      "url": "https://oenergetice.cz/en/energy-storage/battery-prices-rose-for-only-the-second-time-on-record-this-year-for-the-first-time-they-were-higher-in-america-than-in-europe",
-      "source": "oEnergetice",
-      "date": "2026-12-26",
-      "summary": "BloombergNEF's annual survey puts packs up 5% at $117/kWh, only the second yearly rise since 2010, with stationary rack prices up 23% and North America outpacing Europe."
-    },
-    {
-      "title": "Tokyo Gas signs 20-year offtake for a 202 MWh battery in Miyazaki",
-      "url": "https://renewablesnow.com/news/hexa-agrees-49-mw-energy-storage-offtake-with-tokyo-gas-in-miyazaki-1307425/",
-      "source": "Renewables Now",
-      "date": "2026-12-25",
-      "summary": "Hexa Energy Services will develop and own the 49.1 MW / 202.1 MWh project and Tokyo Gas will run it, with commercial operation targeted for fiscal 2030."
     }
   ]
 }
