@@ -1,6 +1,41 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "title": "Adani Green adds 3,055 MWh of batteries at Khavda",
+      "url": "https://list.solar/news/adani-green-khavda-3055-mwh-battery-commercial-operation/",
+      "source": "List.solar",
+      "date": "2027-01-01",
+      "summary": "Three projects went into commercial operation at Khavda on 31 December, lifting Adani Green's operating storage fleet to 13,197 MWh; the filing gives no power rating or suppliers."
+    },
+    {
+      "title": "Korean state investors take a stake in an Australian solar and battery project",
+      "url": "https://www.pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess/",
+      "source": "pv magazine",
+      "date": "2027-01-01",
+      "summary": "KIND and KOMIPO will co-fund the rest of European Energy's 130 MW Winton North solar park and its 100 MW / 220 MWh battery in Victoria, with the stake size undisclosed."
+    },
+    {
+      "title": "Chile's grid-strength rules risk choking battery charging",
+      "url": "https://www.ess-news.com/2027/01/01/chiles-grid-restrictions-could-curtail-bess-charging-increase-renewable-losses/",
+      "source": "ESS News",
+      "date": "2027-01-01",
+      "summary": "Aurora Energy Research estimates the new requirements would have lifted October and November curtailment by 20%, about 400 GWh, and would restrict charging in the north."
+    },
+    {
+      "title": "Bigger cells are taking over storage, but the savings are still a forecast",
+      "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-larger-storage-cells-reach-volume-production-as-lithium-prices-swing/",
+      "source": "pv magazine",
+      "date": "2027-01-01",
+      "summary": "Cells of 500Ah and above passed 10% of utility-scale shipments in the first half of 2026, though S&P puts cells and modules at only 25% to 45% of BESS capex."
+    },
+    {
+      "title": "Kerala sets up a dedicated battery team as four projects near completion",
+      "url": "https://www.thehindu.com/news/national/kerala/kerala-state-electricity-board-creates-dedicated-team-for-speedy-bess-development/article71880047.ece",
+      "source": "The Hindu",
+      "date": "2027-01-01",
+      "summary": "The state utility has one large battery running at Mulleria in Kasaragod and wants four more in service by March for the summer peak."
+    },
     {
       "title": "India ties battery storage subsidies to 40% local content",
       "url": "https://www.financialexpress.com/business/industry/40-local-content-must-for-battery-storage-aid/4423361/",
@@ -175,41 +210,6 @@
       "source": "pv magazine",
       "date": "2026-12-28",
       "summary": "SECI's FDRE-X tender awarded 1,200 MW of assured peak supply backed by four hours of storage at ₹6.12 to ₹6.15/kWh, a touch above August's round."
-    },
-    {
-      "title": "SolarPower Europe lays out what 200 GW of storage by 2030 would take",
-      "url": "https://www.pveurope.eu/solar-storage/solarpower-europe-maps-route-200-gw-storage",
-      "source": "pv Europe",
-      "date": "2026-12-28",
-      "summary": "Its new paper says Europe must more than double its storage fleet in five years, and calls for market-rule, grid-charge and supply-chain fixes, noting 92% of cells still come from abroad."
-    },
-    {
-      "title": "Tianjin approves 720 MW offshore solar with 800 MWh of batteries",
-      "url": "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage/",
-      "source": "pv magazine",
-      "date": "2026-12-28",
-      "summary": "The array will feed a chemical complex through a dedicated line and cover more than a third of its power demand, with construction due to start in 2027."
-    },
-    {
-      "title": "Citicore to add batteries to all its Philippine solar plants",
-      "url": "https://tribune.net.ph/2026/12/28/citicore-to-pair-all-solar-plants-with-battery-storage-as-doe-pushes-grid-flexibility",
-      "source": "Daily Tribune",
-      "date": "2026-12-28",
-      "summary": "The developer plans storage at every solar site it builds, with 240 MWh at Tuy in Batangas reaching mechanical completion on top of 320 MWh already running."
-    },
-    {
-      "title": "Sumitomo offers Japanese homes solar and storage with no upfront cost",
-      "url": "https://www.ess-news.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes/",
-      "source": "ESS News",
-      "date": "2026-12-28",
-      "summary": "SC Smart Energy will own the panels, battery and home energy system and charge households per kilowatt-hour, ahead of Japan's battery requirement for new detached homes in April 2027."
-    },
-    {
-      "title": "Arbin Energy starts building a 5 GWh-a-year battery factory in Vietnam",
-      "url": "https://vietnamnews.vn/economy/1807390/first-battery-energy-storage-project-to-build-in-da-nang.html",
-      "source": "Vietnam News",
-      "date": "2026-12-27",
-      "summary": "The $117 million plant in Da Nang's hi-tech park is designed for 5 GWh of annual BESS output and is expected to create about 1,700 jobs."
     }
   ]
 }

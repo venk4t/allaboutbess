@@ -1,4 +1,24 @@
 {
+  "https://list.solar/news/adani-green-khavda-3055-mwh-battery-commercial-operation/": {
+    "image": "https://list.solar/images/news/2027/01/adani-green-khavda-3055-mwh-battery-commercial-operation-1200.webp",
+    "date": "2027-01-01"
+  },
+  "https://www.pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess/": {
+    "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Australia-Solar-Farm.jpeg",
+    "date": "2027-01-01"
+  },
+  "https://www.ess-news.com/2027/01/01/chiles-grid-restrictions-could-curtail-bess-charging-increase-renewable-losses/": {
+    "image": "https://www.ess-news.com/wp-content/uploads/2027/01/dm-david-qAqJuXya6S4-unsplash-2048x1302-1.jpg",
+    "date": "2027-01-01"
+  },
+  "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-larger-storage-cells-reach-volume-production-as-lithium-prices-swing/": {
+    "image": "https://www.pv-magazine.com/wp-content/uploads/2025/01/314Ah_Container_Side_230901_01-1536x986-1-600x385-1.jpg",
+    "date": "2027-01-01"
+  },
+  "https://www.thehindu.com/news/national/kerala/kerala-state-electricity-board-creates-dedicated-team-for-speedy-bess-development/article71880047.ece": {
+    "image": "https://th-i.thgim.com/public/incoming/wtfn77/article71880135.ece/alternates/LANDSCAPE_1200/IMG_BL22_BESS_2_1_B0EU8U9S.jpg",
+    "date": "2027-01-01"
+  },
   "https://www.financialexpress.com/business/industry/40-local-content-must-for-battery-storage-aid/4423361/": {
     "image": "https://images.financialexpressdigital.com/2026/12/nergysto.canva__20261231163416.jpg",
     "date": null
@@ -98,25 +118,5 @@
   "https://www.pv-magazine.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh/": {
     "image": "https://www.pv-magazine.com/wp-content/uploads/2026/09/ACME-Solar.png",
     "date": "2026-12-28"
-  },
-  "https://www.pveurope.eu/solar-storage/solarpower-europe-maps-route-200-gw-storage": {
-    "image": "https://www.pveurope.eu/sites/default/files/styles/discover/public/aurora/2026/11/578782.png?itok=MGKHa914",
-    "date": "2026-12-28"
-  },
-  "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage/": {
-    "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Chemical-Cluster-in-Tianjin-China.jpg",
-    "date": "2026-12-28"
-  },
-  "https://tribune.net.ph/2026/12/28/citicore-to-pair-all-solar-plants-with-battery-storage-as-doe-pushes-grid-flexibility": {
-    "image": "https://images.assettype.com/tribune/2026-12-28/upumh169/ARTCARDS-NIGHT-SHIFT-NASH-2026-12-29T075343.709.png?w=1200&amp;auto=format&amp;q=70&amp;rect=0%2C0%2C1920%2C1080&amp;h=675&amp;fit=crop",
-    "date": "2026-12-28"
-  },
-  "https://www.ess-news.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes/": {
-    "image": "https://www.ess-news.com/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-07.46.55.jpg",
-    "date": "2026-12-28"
-  },
-  "https://vietnamnews.vn/economy/1807390/first-battery-energy-storage-project-to-build-in-da-nang.html": {
-    "image": "https://image.vietnamnews.vn/uploadvnnews/Article/2026/12/27/555148_duanpin.jpg",
-    "date": null
   }
 }
